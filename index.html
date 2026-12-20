@@ -1,0 +1,2397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Rohit Saraf is a video editor, motion graphics designer and cinematographer based in Dehradun, India, creating cinematic visuals, creative edits, photography and content for brands and digital platforms.">
+  <meta property="og:title" content="Rohit Saraf — Video Editor · Motion Graphics Designer · Cinematographer">
+  <meta property="og:description" content="Visuals with a story. Edits with a purpose.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-showreel-poster.jpg">
+  <link rel="icon" href="data:,">
+  <title>Rohit Saraf — Video Editor · Motion Graphics Designer · Cinematographer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js-3d");</script>
+  <style>
+    :root{
+      --bg:#0a0c0f; --bg-2:#0f1218; --panel:#161b23; --panel-2:#1b212c;
+      --ink:#f5f7fa; --body:#c9d0db; --muted:#9aa5b5;
+      --line:rgba(245,247,250,.15); --line-soft:rgba(245,247,250,.08);
+      --blue:#2563eb; --blue-hover:#1d4ed8; --blue-bright:#7db1ff;
+      --max:1460px; --pad:clamp(20px,4.5vw,72px);
+      --ease:cubic-bezier(.22,1,.36,1);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{
+      margin:0;background:var(--bg);color:var(--ink);
+      font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+      font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;
+      padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+      overflow-x:hidden;
+    }
+    img,video{display:block;max-width:100%}
+    a{color:inherit}
+    button{font:inherit;color:inherit}
+    ::selection{background:var(--blue);color:#fff}
+    :focus-visible{outline:3px solid var(--blue-bright);outline-offset:3px}
+
+    /* ---------- chrome ---------- */
+    .skip{position:fixed;left:16px;top:-80px;z-index:200;background:var(--ink);color:var(--bg);padding:12px 18px;text-decoration:none;font-weight:700;transition:top .2s}
+    .skip:focus{top:14px}
+    .side-tab{
+      position:fixed;left:0;top:50%;z-index:60;transform:translateY(-50%);
+      background:var(--blue);color:#fff;padding:22px 10px;
+      writing-mode:vertical-rl;rotate:180deg;letter-spacing:.34em;
+      font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;text-transform:uppercase;
+    }
+    header{
+      position:fixed;inset:0 0 auto 0;z-index:70;color:var(--ink);
+      background:rgba(10,12,15,.86);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);
+      border-bottom:1px solid var(--line-soft);
+      transition:background .35s,border-color .35s;
+    }
+    header.at-top{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:transparent}
+    .nav{max-width:var(--max);margin:0 auto;padding:0 var(--pad);min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .wordmark{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;letter-spacing:.08em;font-size:15px;white-space:nowrap;min-height:44px}
+    .wordmark .rs{background:var(--ink);color:var(--bg);padding:7px 8px 6px;font-size:12px;letter-spacing:.04em;line-height:1}
+    .wordmark .rs i{color:var(--blue);font-style:normal}
+    nav{display:flex;align-items:center;gap:clamp(2px,2vw,26px)}
+    nav a{text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:12px 8px;position:relative}
+    nav a::after{content:"";position:absolute;left:8px;right:8px;bottom:7px;height:2px;background:var(--blue-bright);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+    nav a:hover::after,nav a:focus-visible::after{transform:scaleX(1)}
+    nav a.nav-cta{background:var(--blue);color:#fff;padding:12px 16px;transition:background .25s}
+    nav a.nav-cta:hover{background:var(--blue-hover)}
+    nav a.nav-cta::after{display:none}
+
+    .wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+    section{position:relative}
+    .section-pad{padding-block:clamp(68px,9vw,128px)}
+    .label{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px;margin:0 0 24px}
+    .label::before{content:"*";color:var(--blue-bright);font-size:20px;line-height:0;letter-spacing:0}
+    .label .no{border:1px solid var(--line);padding:3px 8px;letter-spacing:.12em;color:var(--blue-bright)}
+    .giant{font-size:clamp(3rem,8.2vw,8.4rem);line-height:.92;letter-spacing:-.055em;font-weight:800;margin:0;text-wrap:balance;color:var(--ink)}
+    .giant .dot{color:var(--blue-bright)}
+    .lede{font-size:clamp(1.05rem,1.6vw,1.3rem);line-height:1.55;color:var(--body);max-width:56ch}
+    .btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:13px 22px;text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+    .btn svg{width:15px;height:15px;flex:none}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-solid{background:var(--blue);border-color:var(--blue);color:#fff}
+    .btn-solid:hover{background:var(--blue-hover);border-color:var(--blue-hover)}
+    .btn-ghost:hover{background:var(--ink);color:var(--bg)}
+
+    /* ---------- hero (full-background showreel) ---------- */
+    .hero{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);isolation:isolate}
+    .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;z-index:-2}
+    .hero-shade{position:absolute;inset:0;z-index:-1;background:
+      linear-gradient(90deg,rgba(6,8,12,.82) 0%,rgba(6,8,12,.56) 44%,rgba(6,8,12,.16) 74%,rgba(6,8,12,.36) 100%),
+      linear-gradient(180deg,rgba(6,8,12,.58),rgba(6,8,12,0) 27%,rgba(6,8,12,0) 52%,rgba(10,12,15,.92))}
+    .hero-inner{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:clamp(124px,17vh,176px)}
+    .hero-copy{max-width:1020px;padding-bottom:clamp(34px,6vh,62px)}
+    .hero-kicker{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#cfd6e2;margin:0 0 22px}
+    .hero-kicker b{color:var(--blue-bright)}
+    h1.name{font-size:clamp(4.2rem,11.5vw,11.8rem);line-height:.82;letter-spacing:-.065em;font-weight:900;margin:0;text-transform:uppercase;text-shadow:0 4px 44px rgba(0,0,0,.45)}
+    h1.name .outline{display:block;color:transparent;-webkit-text-stroke:2.5px var(--ink)}
+    .hero-headline{font-size:clamp(1.7rem,3.4vw,3.1rem);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin:34px 0 0;max-width:17ch}
+    .hero-headline em{font-style:normal;color:var(--blue-bright)}
+    .hero-sub{margin:22px 0 0;max-width:52ch;color:#e8ecf3;font-size:clamp(1rem,1.4vw,1.15rem)}
+    .hero-roles{margin:26px 0 0;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#c3ccd9;line-height:2}
+    .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+    .hero .btn-ghost{background:rgba(6,8,12,.32);border-color:rgba(245,247,250,.7)}
+    .hero .btn-ghost:hover{background:var(--ink);color:var(--bg)}
+    .hero-avail{display:flex;align-items:center;gap:10px;margin-top:30px;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+    .hero-avail .pulse{width:9px;height:9px;border-radius:50%;background:#3ecf7a;flex:none;box-shadow:0 0 0 0 rgba(62,207,122,.5);animation:pulse 2.4s infinite}
+    @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(62,207,122,0)}100%{box-shadow:0 0 0 0 rgba(62,207,122,0)}}
+    .hero-meta{border-top:1px solid rgba(245,247,250,.38);display:grid;grid-template-columns:repeat(4,1fr)}
+    .hero-meta div{padding:20px 22px 26px 0;border-right:1px solid rgba(245,247,250,.22)}
+    .hero-meta div+div{padding-left:22px}
+    .hero-meta div:last-child{border-right:0}
+    .hero-meta span{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#aeb9ca;margin-bottom:7px}
+    .hero-meta strong{font-size:15.5px;line-height:1.35}
+
+    /* ---------- intro (short) ---------- */
+    .intro{border-top:1px solid var(--line-soft)}
+    .intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,110px);align-items:start}
+    .intro-big{font-size:clamp(1.65rem,3.2vw,2.9rem);line-height:1.18;letter-spacing:-.028em;font-weight:650;margin:0}
+    .intro-big .dim{color:var(--muted)}
+    .intro-side p{margin:0;color:var(--body)}
+    .intro-list{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}
+    .intro-list li{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+    .intro-list li span:last-child{color:var(--blue-bright);text-align:right}
+
+    /* ---------- selected work ---------- */
+    .work{background:var(--bg-2);border-block:1px solid var(--line-soft)}
+    .work-head{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:end}
+    .work-head .lede{margin:0;justify-self:end}
+    .filters{display:flex;flex-wrap:wrap;gap:9px;margin:clamp(34px,5vw,54px) 0 30px}
+    .filters button{min-height:46px;padding:11px 18px;background:transparent;color:var(--ink);border:1px solid var(--line);cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;transition:background .25s,color .25s,border-color .25s}
+    .filters button:hover{border-color:var(--blue-bright);color:var(--blue-bright)}
+    .filters button[aria-pressed="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
+    .work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.6vw,38px) clamp(14px,2vw,28px)}
+    .card{background:none;border:0;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;min-width:0}
+    .card .thumb{position:relative;overflow:hidden;background:var(--panel);aspect-ratio:4/5;width:100%}
+    .card.wide{grid-column:span 2}
+    .card.wide .thumb{aspect-ratio:16/10}
+    .card.square .thumb{aspect-ratio:1/1}
+    .card .thumb img,.card .thumb video{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+    /* inline card video sits over the poster and fades in once it is
+       actually playing, so the poster covers load time and any failure */
+    .card .thumb video{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .55s var(--ease),transform .7s var(--ease)}
+    .card .thumb video.is-playing{opacity:1}
+    .card:hover .thumb img,.card:focus-visible .thumb img,
+    .card:hover .thumb video,.card:focus-visible .thumb video{transform:scale(1.045)}
+    .card .chip{position:absolute;z-index:2;left:12px;top:12px;background:rgba(6,8,12,.8);color:var(--ink);font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:6px 9px;backdrop-filter:blur(6px)}
+    .card .play-chip{position:absolute;z-index:2;right:12px;bottom:12px;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;transition:background .25s,transform .25s}
+    .card:hover .play-chip{background:var(--blue-hover);transform:scale(1.08)}
+    .card .play-chip svg{width:15px;height:15px;margin-left:2px}
+    .card .sound-chip{position:absolute;z-index:3;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(245,247,250,.4);background:rgba(6,8,12,.8);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px);transition:background .25s,border-color .25s,transform .25s}
+    .card .sound-chip:hover{background:rgba(6,8,12,.94);transform:scale(1.06)}
+    .card .sound-chip.is-on{background:var(--blue);border-color:var(--blue)}
+    .card .sound-chip svg{width:19px;height:19px}
+    .card .meta{padding-top:15px;display:grid;gap:4px}
+    .card .meta .cat{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-bright)}
+    .card .meta h3{margin:0;font-size:clamp(1.02rem,1.5vw,1.28rem);line-height:1.2;letter-spacing:-.02em}
+    .card .meta p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+    /* ---------- photography ---------- */
+    .photo-head{display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+    .photo-head .lede{margin:0;justify-self:end}
+    .gallery{margin-top:clamp(44px,6vw,72px)}
+    .gallery:first-of-type{margin-top:0}
+    .gallery-head{display:flex;justify-content:space-between;align-items:baseline;gap:22px;flex-wrap:wrap;border-top:1.5px solid var(--ink);padding-top:20px;margin-bottom:24px}
+    .gallery-head h3{margin:0;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.04em;line-height:1}
+    .gallery-head p{margin:0;color:var(--muted);max-width:52ch}
+    .masonry{columns:3;column-gap:clamp(14px,2vw,26px)}
+    .masonry .photo-btn{display:block;width:100%;border:0;padding:0;margin:0 0 clamp(14px,2vw,26px);background:var(--panel);cursor:zoom-in;break-inside:avoid;overflow:hidden}
+    .masonry img{width:100%;height:auto;transition:transform .7s var(--ease)}
+    .masonry .photo-btn:hover img{transform:scale(1.03)}
+    .accuracy{margin-top:28px;border:1px solid var(--line);border-left:3px solid var(--blue);padding:20px 24px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;background:var(--panel)}
+    .accuracy .mark{font-size:30px;line-height:1;color:var(--blue-bright);font-weight:800}
+    .accuracy p{margin:0;color:var(--body);max-width:78ch}
+    .accuracy strong{color:var(--ink)}
+
+    /* ---------- about + timeline (combined) ---------- */
+    .about{background:var(--bg-2);border-block:1px solid var(--line-soft)}
+    .about-grid{display:grid;grid-template-columns:minmax(280px,.78fr) 1.22fr;gap:clamp(34px,6vw,100px);align-items:start}
+    .about-media{position:sticky;top:104px;margin:0}
+    .about-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 68%}
+    .about-media figcaption{display:flex;justify-content:space-between;gap:14px;padding-top:12px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+    .about-copy .giant{font-size:clamp(2.9rem,6.4vw,6.4rem);margin-bottom:30px}
+    .about-copy p{font-size:clamp(1.02rem,1.45vw,1.18rem);color:var(--body);margin:0 0 18px;max-width:64ch}
+    .about-copy p.lead{font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.4;color:var(--ink);font-weight:600;letter-spacing:-.015em}
+    .about-facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);margin-top:34px}
+    .about-facts div{padding:18px 18px 4px 0}
+    .about-facts span{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-bright);margin-bottom:6px}
+    .about-facts strong{font-size:15px;line-height:1.4}
+    .timeline-wrap{margin-top:clamp(52px,7vw,84px)}
+    .timeline-wrap h3{margin:0 0 26px;font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:-.04em;line-height:1}
+    .timeline{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
+    .timeline li{display:grid;grid-template-columns:64px 210px 1fr;gap:clamp(16px,3.5vw,56px);padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+    .timeline .num{font-size:clamp(1.4rem,2.6vw,2.1rem);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--blue-bright)}
+    .timeline .when{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding-top:6px;color:var(--body)}
+    .timeline h4{margin:0 0 6px;font-size:clamp(1.15rem,2vw,1.55rem);letter-spacing:-.03em;line-height:1.15}
+    .timeline p{margin:0;color:var(--muted);max-width:68ch}
+    .timeline a{color:var(--blue-bright);text-underline-offset:3px}
+
+    /* ---------- skills ---------- */
+    .skills-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(18px,2.6vw,38px);margin-top:clamp(36px,5vw,58px)}
+    .skill{border-top:1.5px solid var(--ink);padding-top:18px}
+    .skill .idx{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.18em;color:var(--blue-bright)}
+    .skill h3{margin:10px 0 16px;font-size:1.22rem;letter-spacing:-.025em;line-height:1.2}
+    .skill ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;color:var(--body);font-size:.95rem}
+    .skill li{display:flex;gap:9px}
+    .skill li::before{content:"+";color:var(--blue-bright);font-weight:700}
+    .equipment{margin-top:clamp(44px,6vw,68px);background:var(--panel);border:1px solid var(--line-soft);padding:clamp(26px,4vw,44px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+    .equipment span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-bright)}
+    .equipment strong{display:block;font-size:clamp(1.5rem,3.2vw,2.6rem);letter-spacing:-.035em;line-height:1.1;margin-top:8px}
+    .equipment p{margin:0;color:var(--muted);max-width:38ch}
+
+    /* ---------- contact ---------- */
+    .contact{background:linear-gradient(180deg,#0d1526,var(--bg));border-top:1px solid var(--line-soft)}
+    .contact .giant{font-size:clamp(3.2rem,9vw,9.5rem)}
+    .contact .lede{margin:30px 0 0}
+    .contact-links{margin-top:clamp(44px,6vw,68px);border-top:1px solid var(--line)}
+    .contact-links a{display:grid;grid-template-columns:190px 1fr auto;gap:22px;align-items:center;padding:24px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-height:64px;transition:background .25s,padding .25s var(--ease)}
+    .contact-links a:hover{background:rgba(37,99,235,.12);padding-left:16px}
+    .contact-links .kind{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-bright)}
+    .contact-links .value{font-size:clamp(1.15rem,2.6vw,2rem);font-weight:700;letter-spacing:-.03em;overflow-wrap:anywhere}
+    .contact-links .arrow{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;flex:none;transition:background .25s,border-color .25s}
+    .contact-links a:hover .arrow{background:var(--blue);border-color:var(--blue);color:#fff}
+    .contact-links .arrow svg{width:17px;height:17px}
+    .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+    footer{background:var(--bg);color:var(--muted);border-top:1px solid var(--line-soft)}
+    .footer-in{max-width:var(--max);margin:0 auto;padding:26px var(--pad) calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+    .footer-in a{padding:8px 0;text-underline-offset:4px;color:var(--blue-bright)}
+
+    /* ---------- dialogs ---------- */
+    dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none}
+    dialog::backdrop{background:rgba(4,6,10,.86);backdrop-filter:blur(8px)}
+    .project-dialog{width:min(1220px,96vw);max-height:94svh;background:var(--bg-2);color:var(--ink);overflow:auto;border:1px solid var(--line);margin:auto}
+    .project-dialog[open]{display:flex;flex-direction:column}
+    .project-dialog .dialog-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,360px);align-items:stretch;min-width:0}
+    .dialog-media{background:#000;display:grid;place-items:center;position:sticky;top:52px;align-self:start;width:100%;min-width:0}
+    .video-wrap{position:relative;width:100%;background:#000}
+    .dialog-media.is-wide .video-wrap{aspect-ratio:16/9}
+    .dialog-media.is-tall .video-wrap{aspect-ratio:9/16;height:min(80svh,740px);width:auto;max-width:100%}
+    .dialog-media.is-square .video-wrap{aspect-ratio:1/1;height:min(80svh,640px);width:auto;max-width:100%}
+    .dialog-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+    .dialog-media>img{width:100%;height:auto;max-height:80svh;object-fit:contain}
+    .video-overlay{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:2}
+    .big-play{pointer-events:auto;width:88px;height:88px;border-radius:50%;border:0;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 14px 44px rgba(0,0,0,.55)}
+    .big-play:hover{background:var(--blue-hover)}
+    .big-play svg{width:36px;height:36px;margin-left:5px}
+    .big-play[hidden],.sound-btn[hidden],.video-loading[hidden]{display:none}
+    .video-loading{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);padding:9px 16px;background:rgba(6,8,12,.82);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+    .sound-btn{position:absolute;top:14px;left:14px;z-index:3;display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 18px;border:1.5px solid rgba(245,247,250,.85);background:rgba(6,8,12,.82);color:#fff;cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+    .sound-btn:hover{background:var(--blue);border-color:var(--blue)}
+    .sound-btn svg{width:18px;height:18px;flex:none}
+    .dialog-body{padding:clamp(24px,3vw,40px);padding-bottom:calc(clamp(24px,3vw,40px) + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:flex;flex-direction:column;min-width:0}
+    .dialog-body .cat{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-bright);margin:0 0 14px}
+    .dialog-body h3{margin:0;font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.04;letter-spacing:-.04em;overflow-wrap:break-word}
+    .dialog-body .desc{color:var(--body);font-size:1.02rem;margin:18px 0 0;overflow-wrap:break-word}
+    .spec{margin:28px 0 0;border-top:1.5px solid var(--ink)}
+    .spec div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+    .spec dt{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+    .spec dd{margin:0;font-weight:600;min-width:0;overflow-wrap:break-word}
+    .dialog-thumbs{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+    .dialog-thumbs button{border:2px solid transparent;padding:0;background:none;cursor:pointer;width:76px;height:76px;overflow:hidden}
+    .dialog-thumbs button[aria-pressed="true"]{border-color:var(--blue-bright)}
+    .dialog-thumbs img{width:100%;height:100%;object-fit:cover}
+    .dialog-actions{margin-top:auto;padding-top:30px;display:flex;gap:10px;flex-wrap:wrap}
+    .dialog-close{position:sticky;top:0;align-self:flex-end;flex:none;z-index:6;width:52px;height:52px;border:0;background:var(--blue);color:#fff;cursor:pointer;display:grid;place-items:center}
+    .dialog-close:hover{background:var(--blue-hover)}
+    .dialog-close svg{width:20px;height:20px}
+    .lightbox{width:min(1240px,96vw);max-height:94svh;background:var(--bg);color:var(--ink);overflow:hidden;border:1px solid var(--line)}
+    .lightbox figure{margin:0;display:grid;grid-template-rows:minmax(0,1fr) auto;height:min(94svh,980px)}
+    .lightbox .stage{display:grid;place-items:center;min-height:0;padding:18px}
+    .lightbox img{max-width:100%;max-height:calc(94svh - 112px);width:auto;height:auto;object-fit:contain}
+    .lightbox figcaption{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 18px calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));border-top:1px solid var(--line)}
+    .lightbox .caption{color:var(--body);font-size:.95rem}
+    .lightbox .count{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;color:var(--muted);white-space:nowrap}
+    .lb-controls{display:flex;gap:8px}
+    .lb-controls button{width:48px;height:48px;border:1px solid var(--line);background:rgba(245,247,250,.06);color:var(--ink);cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(10px)}
+    .lb-controls button:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+    .lb-controls svg{width:19px;height:19px}
+
+    /* Content is never hidden waiting on scroll — headings, galleries and
+       notes must read correctly in any capture or print. */
+    .reveal{opacity:1;transform:none}
+
+    @media (max-width:1180px){
+      .side-tab{display:none}
+      .work-grid{grid-template-columns:repeat(3,1fr)}
+      .card.wide{grid-column:span 2}
+      .skills-grid{grid-template-columns:repeat(3,1fr)}
+    }
+    @media (max-width:920px){
+      .hero-shade{background:
+        linear-gradient(180deg,rgba(6,8,12,.62),rgba(6,8,12,.34) 38%,rgba(6,8,12,.55) 62%,rgba(10,12,15,.94)),
+        linear-gradient(90deg,rgba(6,8,12,.55),rgba(6,8,12,.10) 80%)}
+      .hero-meta{grid-template-columns:repeat(2,1fr)}
+      .hero-meta div{border-bottom:1px solid rgba(245,247,250,.22);padding:18px 16px 20px 0}
+      .hero-meta div:nth-child(odd){padding-left:0}
+      .hero-meta div:nth-child(even){padding-left:18px;border-right:0}
+      .intro-grid,.work-head,.photo-head,.about-grid{grid-template-columns:1fr}
+      .work-head .lede,.photo-head .lede{justify-self:start}
+      .about-media{position:static;max-width:560px}
+      .timeline li{grid-template-columns:52px 1fr}
+      .timeline .when{grid-column:2;padding-top:0}
+      .timeline .what{grid-column:2}
+      .project-dialog{width:min(1220px,96vw);max-height:94svh}
+      .project-dialog .dialog-grid{grid-template-columns:minmax(0,1fr)}
+      .dialog-media{position:relative;top:auto;align-self:stretch}
+      .dialog-media.is-tall .video-wrap{height:min(66svh,620px)}
+      .dialog-media.is-square .video-wrap{height:min(66svh,560px)}
+      .dialog-media>img{max-height:66svh}
+      .dialog-body{padding:24px 22px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+      .spec div{grid-template-columns:84px minmax(0,1fr)}
+    }
+    @media (max-width:680px){
+      html{scroll-padding-top:78px}
+      .nav{min-height:60px;gap:8px}
+      .wordmark{font-size:12.5px;gap:8px}
+      .wordmark .full{display:none}
+      nav{gap:0}
+      nav a{font-size:10px;letter-spacing:.1em;padding:12px 6px}
+      nav a.nav-cta{padding:11px 10px}
+      .hero-inner{padding-top:108px}
+      h1.name{font-size:clamp(3.6rem,17vw,5.4rem)}
+      h1.name .outline{-webkit-text-stroke-width:1.8px}
+      .hero-headline{margin-top:26px}
+      .hero-ctas{margin-top:28px}
+      .work-grid{grid-template-columns:repeat(2,1fr);gap:26px 14px}
+      .card.wide{grid-column:span 2}
+      .card .meta p{display:none}
+      .masonry{columns:2;column-gap:12px}
+      .masonry .photo-btn{margin-bottom:12px}
+      .accuracy{grid-template-columns:1fr}
+      .about-facts{grid-template-columns:1fr}
+      .about-facts div{border-bottom:1px solid var(--line);padding-bottom:16px}
+      .skills-grid{grid-template-columns:1fr}
+      .contact-links a{grid-template-columns:1fr auto;gap:8px 16px}
+      .contact-links .kind{grid-column:1}
+      .contact-links .value{grid-column:1}
+      .contact-links .arrow{grid-column:2;grid-row:1/3}
+      .spec div{grid-template-columns:84px minmax(0,1fr)}
+      .lightbox figcaption{align-items:flex-start;flex-wrap:wrap}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+      .reveal{opacity:1;transform:none}
+    }
+
+    /* ============================================================
+       3D-feel layer — restrained depth. Small angles, slow easing,
+       transform/opacity only. Everything below is enhancement:
+       with JS off or reduced motion, the flat layout stands as-is.
+       ============================================================ */
+
+    /* depth shadows on display type */
+    h1.name{text-shadow:0 1px 0 rgba(10,14,22,.9),0 2px 0 rgba(10,14,22,.55),0 3px 0 rgba(37,99,235,.28),0 22px 54px rgba(0,0,0,.55)}
+    .giant{text-shadow:0 1px 0 rgba(0,0,0,.6),0 2px 0 rgba(37,99,235,.16),0 14px 34px rgba(0,0,0,.35)}
+
+    /* header gains depth once it leaves the hero */
+    header:not(.at-top){box-shadow:0 18px 44px rgba(0,0,0,.45)}
+
+    /* ---------- hero layers ---------- */
+    .hero{--mx:0;--my:0;--hs:0px}
+    .hero-video{transform:translate3d(calc(var(--mx)*-16px),calc(var(--my)*-11px + var(--hs)),0) scale(1.09);will-change:transform}
+    .hero-shade{transform:translate3d(calc(var(--mx)*-7px),calc(var(--my)*-5px),0) scale(1.04)}
+    .hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+      background:radial-gradient(120% 90% at 50% 42%,transparent 55%,rgba(3,5,9,.5) 100%)}
+    .hero-glow{position:absolute;z-index:0;width:56vmax;height:56vmax;left:0;top:0;pointer-events:none;border-radius:50%;
+      background:radial-gradient(circle,rgba(59,130,246,.16),rgba(59,130,246,.05) 42%,transparent 68%);
+      transform:translate3d(calc(var(--gx,50vw) - 28vmax),calc(var(--gy,40vh) - 28vmax),0);opacity:0;transition:opacity .8s ease}
+    .hero.glow-on .hero-glow{opacity:1}
+    .hero-inner{position:relative;z-index:1;perspective:1200px}
+    .hero-copy{transform:translate3d(calc(var(--mx)*11px),calc(var(--my)*8px - var(--hs)*.35),0) rotateX(calc(var(--my)*-1.1deg)) rotateY(calc(var(--mx)*1.4deg));transform-style:preserve-3d;will-change:transform}
+    .hero-copy h1.name{transform:translateZ(46px)}
+    .hero-copy .hero-headline{transform:translateZ(30px)}
+    .hero-copy .hero-sub,.hero-copy .hero-roles{transform:translateZ(18px)}
+    .hero-copy .hero-ctas,.hero-copy .hero-avail{transform:translateZ(24px)}
+    .hero-meta{transform:translate3d(calc(var(--mx)*5px),calc(var(--my)*4px),0)}
+
+    /* ---------- oversized background words (scroll parallax) ---------- */
+    section.has-bg-word{overflow-x:clip}
+    section.has-bg-word>.wrap{position:relative;z-index:1}
+    .bg-word{position:absolute;top:clamp(8px,2vw,30px);right:-.06em;z-index:0;pointer-events:none;user-select:none;
+      font-weight:900;font-size:clamp(7rem,19vw,19rem);line-height:.82;letter-spacing:-.04em;text-transform:uppercase;
+      color:transparent;-webkit-text-stroke:1.5px rgba(148,178,255,.07);
+      transform:translate3d(0,var(--par,0px),0);will-change:transform}
+    .bg-word.left{right:auto;left:-.06em}
+
+    /* ---------- scroll reveal with depth ---------- */
+    .js-3d .reveal{opacity:0;transform:perspective(1100px) translateY(38px) translateZ(-46px) rotateX(2.2deg);
+      transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0ms)}
+    .js-3d .reveal.in{opacity:1;transform:perspective(1100px) translateY(0) translateZ(0) rotateX(0)}
+    @media print{.js-3d .reveal{opacity:1;transform:none}}
+
+    /* ---------- project cards: tilt + inner parallax ---------- */
+    .work-grid{perspective:1400px}
+    .card{--rx:0deg;--ry:0deg;--px:0;--py:0;transform-style:preserve-3d;
+      transform:perspective(950px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(var(--lift,0px));
+      transition:transform .65s var(--ease)}
+    .card.tilting{transition:transform .12s ease-out;will-change:transform}
+    .card .thumb{transition:box-shadow .55s var(--ease);transform:translateZ(0)}
+    .card:hover .thumb,.card:focus-visible .thumb{
+      box-shadow:calc(var(--px)*-16px) 26px 54px rgba(0,0,0,.55),0 0 0 1px rgba(125,177,255,.38),0 0 34px rgba(37,99,235,.16)}
+    .card .thumb img,.card .thumb video{transform:scale(1.09) translate3d(calc(var(--px)*-9px),calc(var(--py)*-7px),0);transition:transform .65s var(--ease)}
+    .card .thumb video{transition:opacity .55s var(--ease),transform .65s var(--ease)}
+    .card.tilting .thumb img{transition:transform .12s ease-out}
+    .card.tilting .thumb video{transition:opacity .55s var(--ease),transform .12s ease-out}
+    .card .chip{transform:translateZ(34px)}
+    .card .play-chip{transform:translateZ(42px)}
+    .card:hover .play-chip{transform:translateZ(42px) scale(1.08)}
+    .card .sound-chip{transform:translateZ(42px)}
+    .card .sound-chip:hover{transform:translateZ(42px) scale(1.06)}
+    .card .meta{transform:translateZ(22px)}
+    @keyframes cardIn{from{opacity:0;transform:perspective(950px) translateY(30px) translateZ(-38px) rotateX(2.4deg)}to{opacity:1}}
+    .js-3d .card{animation:cardIn .8s var(--ease) backwards;animation-delay:calc(var(--i,0)*55ms)}
+
+    /* ---------- photography: gentle tilt ---------- */
+    .masonry .photo-btn{--rx:0deg;--ry:0deg;--px:0;--py:0;
+      transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));
+      transition:transform .65s var(--ease),box-shadow .55s var(--ease)}
+    .masonry .photo-btn.tilting{transition:transform .12s ease-out,box-shadow .55s var(--ease);will-change:transform}
+    .masonry .photo-btn:hover{box-shadow:calc(var(--px)*-12px) 22px 46px rgba(0,0,0,.5),0 0 0 1px rgba(125,177,255,.32)}
+    .masonry img{transform:scale(1.07) translate3d(calc(var(--px)*-7px),calc(var(--py)*-6px),0);transition:transform .65s var(--ease)}
+    .masonry .photo-btn.tilting img{transition:transform .12s ease-out}
+
+    /* ---------- about: tilted framed photo ---------- */
+    .about-media{--rx:1.2deg;--ry:-3.6deg;
+      transform:perspective(1050px) rotateX(var(--rx)) rotateY(var(--ry));
+      transition:transform .8s var(--ease)}
+    .about-media.tilting{transition:transform .14s ease-out;will-change:transform}
+    .about-media img{box-shadow:26px 34px 64px rgba(0,0,0,.55),14px 14px 0 rgba(37,99,235,.16),0 0 0 1px rgba(245,247,250,.14);
+      transform:scale(1.02)}
+    .js-3d .about-media.reveal{transform:perspective(1050px) translateY(38px) rotateX(3deg) rotateY(-3.6deg)}
+    .js-3d .about-media.reveal.in{transform:perspective(1050px) rotateX(var(--rx)) rotateY(var(--ry))}
+    .timeline li{transition:transform .5s var(--ease),background .5s var(--ease)}
+    .timeline li:hover{transform:translateX(8px);background:rgba(37,99,235,.05)}
+    .js-3d .timeline li.reveal{transform:perspective(1100px) translateY(26px) translateZ(-30px)}
+    .js-3d .timeline li.reveal.in{transform:none}
+    .js-3d .timeline li.reveal.in:hover{transform:translateX(8px)}
+
+    /* ---------- skills / equipment depth ---------- */
+    .skill{transition:transform .55s var(--ease),border-color .55s var(--ease)}
+    .skill:hover{transform:translateY(-5px);border-top-color:var(--blue-bright)}
+    .js-3d .skill.reveal.in:hover{transform:translateY(-5px)}
+    .equipment{box-shadow:0 26px 56px rgba(0,0,0,.42),inset 0 1px 0 rgba(245,247,250,.07)}
+    .accuracy{box-shadow:0 20px 44px rgba(0,0,0,.34)}
+
+    /* ---------- buttons / nav: magnetic lift + depth shadow ---------- */
+    .btn{transform:translate3d(var(--bx,0px),var(--by,0px),0);box-shadow:0 10px 26px rgba(0,0,0,.34);
+      transition:background .25s,color .25s,border-color .25s,transform .45s var(--ease),box-shadow .45s var(--ease)}
+    .btn:hover{transform:translate3d(var(--bx,0px),calc(var(--by,0px) - 2px),0);box-shadow:0 18px 38px rgba(0,0,0,.44),0 0 0 1px rgba(125,177,255,.25)}
+    .btn-solid{box-shadow:0 12px 30px rgba(37,99,235,.34)}
+    .btn-solid:hover{box-shadow:0 20px 42px rgba(37,99,235,.42)}
+    .btn.magnet{transition:background .25s,color .25s,border-color .25s,transform .14s ease-out,box-shadow .45s var(--ease)}
+    nav a{transition:transform .4s var(--ease),color .25s}
+    nav a:hover{transform:translateY(-1.5px)}
+    nav a.nav-cta{box-shadow:0 10px 26px rgba(37,99,235,.32)}
+    .contact-links .arrow{transition:background .25s,border-color .25s,transform .45s var(--ease)}
+    .contact-links a:hover .arrow{transform:translate(3px,-3px)}
+    .filters button{transition:background .25s,color .25s,border-color .25s,transform .4s var(--ease),box-shadow .4s var(--ease)}
+    .filters button:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.36)}
+
+    @media (max-width:680px){
+      .bg-word{font-size:clamp(5.4rem,26vw,8rem)}
+      .about-media{--ry:-2deg}
+      .about-media img{box-shadow:16px 22px 44px rgba(0,0,0,.55),9px 9px 0 rgba(37,99,235,.16),0 0 0 1px rgba(245,247,250,.14)}
+      .hero-video{transform:translate3d(0,var(--hs),0) scale(1.09)}
+      .hero-copy{transform:translate3d(0,calc(var(--hs)*-.35),0)}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .hero-video,.hero-shade,.hero-copy,.hero-meta,.bg-word,.card,.masonry .photo-btn,.about-media{transform:none!important}
+      .hero-copy h1.name,.hero-copy .hero-headline,.hero-copy .hero-sub,.hero-copy .hero-roles,
+      .hero-copy .hero-ctas,.hero-copy .hero-avail,.card .chip,.card .play-chip,.card .sound-chip,.card .meta{transform:none!important}
+      .card .thumb img,.card .thumb video,.masonry img{transform:none!important}
+      .js-3d .card{animation:none}
+      .hero-glow{display:none}
+    }
+
+    /* ============================================================
+       FULL 3D scroll layer — a persistent canvas depth environment
+       sits behind the page; scrolling dollies a camera through it
+       while each section plane tilts/scales with scroll position.
+       Enhancement only: no-JS / reduced-motion keeps the calm,
+       solid-background version above.
+       ============================================================ */
+    #depth-canvas{position:fixed;inset:0;z-index:0;width:100%;height:100%;pointer-events:none}
+    #depth-vignette{position:fixed;inset:0;z-index:0;pointer-events:none;
+      background:radial-gradient(115% 90% at 50% 44%,transparent 52%,rgba(3,5,9,.55) 100%)}
+    #scroll-progress{position:fixed;top:0;left:0;z-index:90;width:100%;height:3px;pointer-events:none;
+      transform-origin:0 50%;transform:scaleX(0);
+      background:linear-gradient(90deg,var(--blue),var(--blue-bright))}
+    html.js-3d main,html.js-3d footer{position:relative;z-index:1}
+    /* sections become translucent planes so the 3D space reads through */
+    html.js-3d .work,html.js-3d .about{background:rgba(13,17,24,.64)}
+    /* transparent sections get a scrim too, so the timeline panels
+       never sit at full strength behind headline text */
+    html.js-3d .intro,html.js-3d #photography,
+    html.js-3d section[aria-labelledby="skills-title"]{background:rgba(10,12,15,.58)}
+    html.js-3d .contact{background:linear-gradient(180deg,rgba(13,21,38,.7),rgba(10,12,15,.8))}
+    html.js-3d footer{background:rgba(10,12,15,.88)}
+    html.js-3d .equipment,html.js-3d .accuracy{background:rgba(20,26,36,.88)}
+    html.js-3d section>.wrap{will-change:transform}
+
+    /* hero: showreel as a tilted plane in space, extruded headline */
+    html.js-3d .hero{background:transparent;perspective:1100px}
+    html.js-3d .hero-video{inset:-5%;width:110%;height:110%;
+      transform:translate3d(calc(var(--mx)*-22px),calc(var(--my)*-14px + var(--hs)),0)
+        rotateY(calc(var(--mx)*2.4deg)) rotateX(calc(var(--my)*-1.7deg)) scale(1.1)}
+    html.js-3d .hero-shade{transform:translate3d(calc(var(--mx)*-9px),calc(var(--my)*-6px),0)
+        rotateY(calc(var(--mx)*1.2deg)) scale(1.08)}
+    html.js-3d .hero-copy{transform:translate3d(calc(var(--mx)*15px),calc(var(--my)*10px - var(--hs)*.4),0)
+        rotateX(calc(var(--my)*-1.6deg)) rotateY(calc(var(--mx)*2deg))}
+    html.js-3d .hero-copy h1.name{transform:translateZ(54px);transform-origin:0 50%;
+      text-shadow:1px 1px 0 #0b1220,2px 2px 0 #0d1526,3px 3px 0 rgba(20,34,64,.9),
+        4px 4px 0 rgba(37,99,235,.45),6px 6px 0 rgba(37,99,235,.22),0 26px 56px rgba(0,0,0,.6)}
+    html.js-3d .hero-copy .hero-headline{transform:translateZ(32px);transform-origin:0 50%}
+    html.js-3d .hero-copy .hero-ctas,html.js-3d .hero-copy .hero-avail{transform:translateZ(24px);transform-origin:0 50%}
+
+    /* selected work: cards on staggered depth planes, hover flies forward */
+    .card{--dz:0px;--bry:0deg;
+      transform:perspective(950px) translateZ(var(--dz)) rotateX(var(--rx))
+        rotateY(calc(var(--ry) + var(--bry))) translateY(var(--lift,0px))}
+    .card.depth-a{--dz:18px;--bry:-3.4deg}
+    .card.depth-b{--dz:-38px;--bry:-1.2deg}
+    .card.depth-c{--dz:-82px;--bry:1.5deg}
+    .card.depth-d{--dz:-18px;--bry:3.6deg}
+    .card:hover,.card:focus-visible{--dz:72px;--bry:0deg}
+
+    /* photography: gallery planes at varying depth/rotation */
+    .masonry .photo-btn{--dz:0px;--bry:0deg;
+      transform:perspective(900px) translateZ(var(--dz)) rotateX(var(--rx))
+        rotateY(calc(var(--ry) + var(--bry)))}
+    .masonry .photo-btn:nth-child(3n+1){--dz:-48px;--bry:-2.8deg}
+    .masonry .photo-btn:nth-child(3n+2){--dz:20px;--bry:1.3deg}
+    .masonry .photo-btn:nth-child(3n){--dz:-88px;--bry:3.2deg}
+    .masonry .photo-btn:hover,.masonry .photo-btn:focus-visible{--dz:60px;--bry:0deg}
+
+    /* about photo sits deeper in its frame; skills stagger in depth */
+    html.js-3d .about-media{--rx:1.7deg;--ry:-5.2deg}
+    @media (min-width:1181px){
+      .skill:nth-child(2),.skill:nth-child(4){margin-top:28px}
+    }
+    /* ---------- MOBILE 3D: unmistakable, still professional ----------
+       Portrait screens get MORE depth, not less: the hero planes sway
+       gently (JS drives --mx/--my), sections are translucent enough for
+       the tunnel to read through, and cards sit on deep staggered
+       planes that tilt as they scroll past. */
+    @media (max-width:680px){
+      html.js-3d .work,html.js-3d .about{background:rgba(13,17,24,.5)}
+      html.js-3d .intro,html.js-3d #photography,
+      html.js-3d section[aria-labelledby="skills-title"]{background:rgba(10,12,15,.46)}
+      html.js-3d .contact{background:linear-gradient(180deg,rgba(13,21,38,.56),rgba(10,12,15,.7))}
+      html.js-3d footer{background:rgba(10,12,15,.8)}
+      html.js-3d .equipment,html.js-3d .accuracy{background:rgba(20,26,36,.84)}
+      .bg-word{-webkit-text-stroke:1.5px rgba(148,178,255,.17)}
+      .js-3d .reveal{transform:perspective(900px) translateY(54px) translateZ(-90px) rotateX(6deg)}
+      .js-3d .reveal.in{transform:perspective(900px) translateY(0) translateZ(0) rotateX(0)}
+      html.js-3d .hero-video{
+        transform:translate3d(calc(var(--mx)*-18px),calc(var(--my)*-12px + var(--hs)),0)
+          rotateY(calc(var(--mx)*3.2deg)) rotateX(calc(var(--my)*-2.4deg)) scale(1.14)}
+      html.js-3d .hero-shade{
+        transform:translate3d(calc(var(--mx)*-8px),calc(var(--my)*-6px),0)
+          rotateY(calc(var(--mx)*1.6deg)) scale(1.06)}
+      html.js-3d .hero-copy{
+        transform:translate3d(calc(var(--mx)*12px),calc(var(--my)*9px - var(--hs)*.45),0)
+          rotateX(calc(var(--my)*-2.2deg)) rotateY(calc(var(--mx)*2.8deg))}
+      html.js-3d .hero-copy h1.name{transform:translateZ(44px);
+        text-shadow:1px 1px 0 #0b1220,2px 2px 0 #0d1526,3px 3px 0 rgba(20,34,64,.95),
+          5px 5px 0 rgba(37,99,235,.55),8px 8px 0 rgba(37,99,235,.28),0 30px 60px rgba(0,0,0,.65)}
+      html.js-3d .hero-copy .hero-headline{transform:translateZ(28px)}
+      html.js-3d .hero-copy .hero-sub,html.js-3d .hero-copy .hero-roles{transform:translateZ(18px)}
+      html.js-3d .hero-copy .hero-ctas,html.js-3d .hero-copy .hero-avail{transform:translateZ(22px)}
+      html.js-3d .hero-meta{transform:translate3d(calc(var(--mx)*6px),calc(var(--my)*4px),0)}
+      html.js-3d .about-media{--rx:2.2deg;--ry:-5.4deg}
+      .card.depth-a{--dz:28px;--bry:-3.6deg}
+      .card.depth-b{--dz:-36px;--bry:-1.4deg}
+      .card.depth-c{--dz:-68px;--bry:1.7deg}
+      .card.depth-d{--dz:-18px;--bry:3.8deg}
+      .card .thumb{box-shadow:-14px 22px 44px rgba(0,0,0,.55),0 0 0 1px rgba(125,177,255,.22)}
+      .masonry .photo-btn:nth-child(3n+1){--dz:-44px;--bry:-3deg}
+      .masonry .photo-btn:nth-child(3n+2){--dz:24px;--bry:1.6deg}
+      .masonry .photo-btn:nth-child(3n){--dz:-76px;--bry:3.4deg}
+      .masonry .photo-btn{box-shadow:-12px 20px 40px rgba(0,0,0,.5),0 0 0 1px rgba(125,177,255,.16)}
+      .card.scroll-tilt,.masonry .photo-btn.scroll-tilt{transition:transform .14s ease-out}
+    }
+    @media (prefers-reduced-motion:reduce){
+      #depth-canvas,#depth-vignette,#scroll-progress{display:none}
+      .card,.masonry .photo-btn{transform:none!important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <div class="side-tab" aria-hidden="true">Rohit Saraf — Portfolio 2026</div>
+
+  <header class="at-top" id="site-header">
+    <div class="nav">
+      <a class="wordmark" href="#top" aria-label="Rohit Saraf, back to top"><span class="rs">RS<i>*</i></span><span class="full">ROHIT SARAF</span></a>
+      <nav aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#photography">Photography</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <noscript><style>header.at-top{background:rgba(10,12,15,.92)}</style></noscript>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-name">
+      <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="auto"
+             poster="assets/hero-showreel-poster.jpg" aria-hidden="true" tabindex="-1"></video>
+      <script>
+        (function(){
+          var v = document.getElementById("hero-video");
+          var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+                      (navigator.connection && navigator.connection.saveData);
+          /* Pick exactly one file up front. A <source> child plus a later
+             src swap made phones start the desktop file, abort it, then
+             download the mobile file — the hero sat on its poster. */
+          v.muted = true;
+          v.src = window.innerWidth <= 680
+            ? "assets/hero-showreel-mobile-v2.mp4"
+            : "assets/hero-showreel-v2.mp4";
+          if (still){ v.removeAttribute("autoplay"); v.preload = "none"; v.pause(); }
+          else {
+            var tryPlay = function(){ var p = v.play(); if (p && p.catch) p.catch(function(){}); };
+            tryPlay();
+            v.addEventListener("canplay", tryPlay);
+          }
+        })();
+      </script>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker"><b>Creative portfolio</b> &nbsp;·&nbsp; Dehradun, India &nbsp;·&nbsp; 2026</p>
+          <h1 class="name" id="hero-name">Rohit<span class="outline">Saraf</span></h1>
+          <p class="hero-headline">Visuals with a story. <em>Edits with a purpose.</em></p>
+          <p class="hero-sub">Video Editor, Motion Graphics Designer &amp; Cinematographer creating cinematic visuals, creative edits, and content for brands and digital platforms.</p>
+          <p class="hero-roles">Visual Storyteller &nbsp;|&nbsp; Photography &nbsp;|&nbsp; Commercial &amp; Social Content</p>
+          <div class="hero-ctas">
+            <a class="btn btn-solid" href="#work">View selected work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v16m0 0 6-6m-6 6-6-6"/></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" data-open-project="showreel">Watch showreel
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+            </button>
+            <a class="btn btn-ghost" href="#contact">Get in touch
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 19 19 5m0 0H9m10 0v10"/></svg>
+            </a>
+          </div>
+          <p class="hero-avail"><span class="pulse" aria-hidden="true"></span>Based in India · Open to Remote &amp; Freelance Opportunities</p>
+        </div>
+        <div class="hero-meta" aria-label="Profile summary">
+          <div><span>Discipline</span><strong>Editing · Motion · Cinematography</strong></div>
+          <div><span>Also</span><strong>Photography &amp; commercial content</strong></div>
+          <div><span>Based in</span><strong>Dehradun, Uttarakhand, India</strong></div>
+          <div><span>Open to</span><strong>Remote, freelance, collaborations &amp; relocation</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section-pad" aria-labelledby="intro-title">
+      <div class="wrap intro-grid">
+        <div class="reveal">
+          <p class="label"><span class="no">01</span> Introduction</p>
+          <h2 class="intro-big" id="intro-title">I shoot, edit and animate visual stories — <span class="dim">from brand reels and motion graphics to product photography that respects the detail.</span></h2>
+        </div>
+        <div class="intro-side reveal">
+          <p>I am a visual creator working across video editing, cinematography, motion graphics, photography, and commercial content — trained in cinematography, experienced in brand content and model shoots, and always developing my post-production craft.</p>
+          <ul class="intro-list">
+            <li><span>Camera</span><span>Sony A7 III</span></li>
+            <li><span>Edit</span><span>Premiere Pro · CapCut</span></li>
+            <li><span>Motion</span><span>After Effects</span></li>
+            <li><span>Photo finish</span><span>Lightroom · Photoshop</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="work section-pad" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="work-head reveal">
+          <div>
+            <p class="label"><span class="no">02</span> Selected work</p>
+            <h2 class="giant" id="work-title">Selected work<span class="dot">.</span></h2>
+          </div>
+          <p class="lede">The strongest pieces, once each — brand edits, creative reels and motion work, playing right in the cards. Tap a speaker for sound, or open any project to watch it full-screen.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter selected work">
+          <button type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; brand</button>
+          <button type="button" data-filter="reels" aria-pressed="false">Creative reels</button>
+          <button type="button" data-filter="motion" aria-pressed="false">Motion graphics</button>
+        </div>
+        <div class="work-grid" id="work-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PHOTOGRAPHY -->
+    <section class="section-pad" id="photography" aria-labelledby="photo-title">
+      <div class="wrap">
+        <div class="photo-head reveal">
+          <div>
+            <p class="label"><span class="no">03</span> Photography</p>
+            <h2 class="giant" id="photo-title">Photography<span class="dot">.</span></h2>
+          </div>
+          <p class="lede">Jewellery and product work alongside fashion and model photography. Select any image for the full-screen lightbox.</p>
+        </div>
+
+        <div class="gallery reveal">
+          <div class="gallery-head">
+            <h3>Jewellery &amp; product</h3>
+            <p>Deepak Jewellers, Mandla — original product photography with space for detail, texture and light.</p>
+          </div>
+          <div class="masonry">
+            <button class="photo-btn" type="button" data-caption="Gold Chain Necklaces — Deepak Jewellers, Mandla"><img src="assets/deepak-jewellers-1.jpg" alt="Gold chain necklaces displayed on a cream bust with Deepak Jewellers branding" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Gold Chain Earrings Collection — Deepak Jewellers, Mandla"><img src="assets/deepak-jewellers-2.jpg" alt="Collection of gold chain earrings arranged in a black velvet display tray with Deepak Jewellers branding" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Gold Pendant Necklace with Red Stone Detail — Deepak Jewellers, Mandla"><img src="assets/deepak-jewellers-4.jpg" alt="Close-up of an ornate gold pendant necklace with red stone detail, matching earrings in a box behind it" loading="lazy"></button>
+          </div>
+          <div class="accuracy">
+            <span class="mark" aria-hidden="true">*</span>
+            <p><strong>How these were made:</strong> the jewellery photographs were taken by Rohit on a Sony A7 III with a standard kit lens. AI tools were used for background replacement on some images. The jewellery itself is real and its design and detail are unaltered.</p>
+          </div>
+        </div>
+
+        <div class="gallery reveal">
+          <div class="gallery-head">
+            <h3>Fashion &amp; model</h3>
+            <p>Fashion series — studio portraits and full-length editorial frames, kept separate from the jewellery work, as it should be.</p>
+          </div>
+          <div class="masonry">
+            <button class="photo-btn" type="button" data-caption="Young &amp; Billionaire — Studio Fashion Series"><img src="assets/fashion-model-1.jpg" alt="Young &amp; Billionaire studio fashion series — close-up portrait in a black top" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Young &amp; Billionaire — Studio Fashion Series"><img src="assets/fashion-model-2.jpg" alt="Young &amp; Billionaire studio fashion series — full-length portrait in a black dress" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Young &amp; Billionaire — Studio Fashion Series"><img src="assets/fashion-model-3.jpg" alt="Young &amp; Billionaire studio fashion series — portrait in a black dress" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Young &amp; Billionaire — Studio Fashion Series"><img src="assets/fashion-model-4.jpg" alt="Young &amp; Billionaire fashion series — full-length editorial frame, two models in a hotel lobby" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Young &amp; Billionaire — Studio Fashion Series"><img src="assets/fashion-model-5.jpg" alt="Young &amp; Billionaire fashion series — full-length editorial frame, models walking toward camera" loading="lazy"></button>
+            <button class="photo-btn" type="button" data-caption="Young &amp; Billionaire — Studio Fashion Series"><img src="assets/fashion-model-6.jpg" alt="Young &amp; Billionaire fashion series — full-length editorial frame in a black dress" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT + TIMELINE -->
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-grid">
+          <figure class="about-media reveal">
+            <img src="assets/rohit-saraf-lake-sunset.jpg" alt="Rohit Saraf sitting by a lake at sunset with a dog beside him" loading="lazy">
+            <figcaption><span>Rohit Saraf</span><span>Dehradun, India</span></figcaption>
+          </figure>
+          <div class="about-copy reveal">
+            <p class="label"><span class="no">04</span> About me</p>
+            <h2 class="giant" id="about-title">About<span class="dot">.</span></h2>
+            <p class="lead">I&rsquo;m Rohit Saraf, a visual creator working across video editing, cinematography, motion graphics, and photography.</p>
+            <p>I&rsquo;ve been interested in cameras and visual storytelling for as long as I can remember. What started as an interest in creating photos and videos gradually turned into something I wanted to pursue professionally — from shooting and working with brands to editing footage, experimenting with motion graphics, and building visual stories.</p>
+            <p>I&rsquo;ve trained in cinematography, worked on brand content and model shoots, and continued developing my skills in post-production. My work ranges from creative edits and brand content to product photography, fashion shoots, and social media content.</p>
+            <p>I&rsquo;m still learning, experimenting, and pushing myself to make better work with every project. I care about the details, the feeling a visual creates, and how the final piece connects with its audience. I&rsquo;m currently based in Dehradun, India, and open to remote opportunities, freelance projects, collaborations, and relocation for the right opportunity.</p>
+            <div class="about-facts">
+              <div><span>Headline</span><strong>Video Editor · Motion Graphics Designer · Cinematographer</strong></div>
+              <div><span>Based in</span><strong>Dehradun, Uttarakhand, India</strong></div>
+              <div><span>Availability</span><strong>Remote · Freelance · Project-based · Collaborations</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-wrap reveal">
+          <p class="label">Education &amp; experience</p>
+          <h3>The journey so far<span style="color:var(--blue-bright)">.</span></h3>
+          <ol class="timeline">
+            <li>
+              <span class="num">(1)</span>
+              <span class="when">2021</span>
+              <div class="what">
+                <h4>BBA Media &amp; Communication — Ajeenkya DY Patil University, Pune</h4>
+                <p>Studied for approximately two years before leaving the programme. The degree was not completed.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">(2)</span>
+              <span class="when">2023</span>
+              <div class="what">
+                <h4>One-year Cinematography Diploma — Asian Academy of Film &amp; Television (AAFT), Film City, Noida</h4>
+                <p>Formal training in cinematography — camera, lighting and visual language for film.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">(3)</span>
+              <span class="when">Nov 2024 – Mar 2025</span>
+              <div class="what">
+                <h4>Clothing brand experience</h4>
+                <p>Worked on brand content and model shoots for a clothing brand.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">(4)</span>
+              <span class="when">2025</span>
+              <div class="what">
+                <h4>Video Editing &amp; Motion Graphics Training — Dehradun</h4>
+                <p>Focused post-production training in editing and motion graphics.</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">(5)</span>
+              <span class="when">2026</span>
+              <div class="what">
+                <h4>Grothmantra</h4>
+                <p>Worked on jobs for the brand over approximately six months. <a href="#work">See the Grothmantra reel in Selected Work</a>.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section-pad" aria-labelledby="skills-title">
+      <div class="wrap">
+        <p class="label reveal"><span class="no">05</span> Skills &amp; software</p>
+        <h2 class="giant reveal" id="skills-title">What I work with<span class="dot">.</span></h2>
+        <div class="skills-grid">
+          <div class="skill reveal">
+            <span class="idx">(01)</span>
+            <h3>Video editing</h3>
+            <ul><li>Adobe Premiere Pro</li><li>CapCut</li><li>AI video editing tools</li><li>Editing rhythm &amp; pacing</li><li>Transitions</li><li>Short-form content</li></ul>
+          </div>
+          <div class="skill reveal">
+            <span class="idx">(02)</span>
+            <h3>Motion graphics</h3>
+            <ul><li>Adobe After Effects</li><li>Typography animation</li><li>Masking &amp; compositing</li><li>3D camera techniques</li><li>Visual effects</li></ul>
+          </div>
+          <div class="skill reveal">
+            <span class="idx">(03)</span>
+            <h3>Photography</h3>
+            <ul><li>Sony A7 III operation</li><li>Product photography</li><li>Jewellery photography</li><li>Fashion photography</li><li>Image editing</li></ul>
+          </div>
+          <div class="skill reveal">
+            <span class="idx">(04)</span>
+            <h3>Post-production</h3>
+            <ul><li>Adobe Lightroom</li><li>Adobe Photoshop</li><li>Colour work</li><li>Retouching</li><li>Visual presentation</li></ul>
+          </div>
+          <div class="skill reveal">
+            <span class="idx">(05)</span>
+            <h3>Commercial content</h3>
+            <ul><li>Brand content</li><li>Logo design</li><li>Promotional visuals</li><li>Product-focused content</li><li>Social media deliverables</li></ul>
+          </div>
+        </div>
+        <div class="equipment reveal">
+          <div>
+            <span>Equipment</span>
+            <strong>Sony A7 III camera with standard kit lens.</strong>
+          </div>
+          <p>That is the kit behind the photography and much of the footage on this page.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="label reveal"><span class="no">06</span> Contact</p>
+        <h2 class="giant reveal" id="contact-title">Have a project in mind?</h2>
+        <p class="lede reveal">I&rsquo;m open to creative collaborations, freelance projects, remote opportunities, and work with brands looking for thoughtful visual content. If you have an idea, let&rsquo;s talk.</p>
+        <div class="contact-links reveal">
+          <a href="mailto:rohittsarraff@gmail.com">
+            <span class="kind">Email</span>
+            <span class="value">rohittsarraff@gmail.com</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 19 19 5m0 0H9m10 0v10"/></svg></span>
+          </a>
+          <a href="https://wa.me/916260051404" target="_blank" rel="noopener">
+            <span class="kind">WhatsApp</span>
+            <span class="value">Message on WhatsApp</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 19 19 5m0 0H9m10 0v10"/></svg></span>
+          </a>
+          <a href="https://www.instagram.com/rohitsaraafff/" target="_blank" rel="noopener">
+            <span class="kind">Instagram</span>
+            <span class="value">@rohitsaraafff</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 19 19 5m0 0H9m10 0v10"/></svg></span>
+          </a>
+          <a href="https://www.linkedin.com/in/rohit-saraf-7513851b1/" target="_blank" rel="noopener">
+            <span class="kind">LinkedIn</span>
+            <span class="value">Rohit Saraf on LinkedIn</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 19 19 5m0 0H9m10 0v10"/></svg></span>
+          </a>
+        </div>
+        <div class="contact-actions reveal">
+          <a class="btn btn-solid" href="assets/Rohit_Saraf_CV.pdf" download>Download CV
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+          </a>
+          <button class="btn btn-ghost" type="button" data-open-project="showreel">Watch showreel
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+          </button>
+          <a class="btn btn-ghost" href="#work">Back to work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 20V4m0 0-6 6m6-6 6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-in">
+      <span>© <span id="year">2026</span> Rohit Saraf</span>
+      <span>Video Editor · Motion Graphics Designer · Cinematographer</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT DIALOG -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" id="dialog-close" aria-label="Close project">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    </button>
+    <div class="dialog-grid">
+      <div class="dialog-media" id="dialog-media"></div>
+      <div class="dialog-body">
+        <p class="cat" id="dialog-cat"></p>
+        <h3 id="dialog-title"></h3>
+        <p class="desc" id="dialog-desc"></p>
+        <dl class="spec" id="dialog-spec"></dl>
+        <div class="dialog-thumbs" id="dialog-thumbs"></div>
+        <div class="dialog-actions" id="dialog-actions"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photography lightbox">
+    <figure>
+      <div class="stage"><img id="lightbox-img" src="assets/deepak-jewellers-1.jpg" alt="Gold chain necklaces displayed on a cream bust with Deepak Jewellers branding"></div>
+      <figcaption>
+        <span class="caption" id="lightbox-caption"></span>
+        <span class="count" id="lightbox-count"></span>
+        <span class="lb-controls">
+          <button type="button" id="lb-prev" aria-label="Previous photograph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" id="lb-next" aria-label="Next photograph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          <button type="button" id="lb-full" aria-label="View full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+          <button type="button" id="lb-close" aria-label="Close lightbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+        </span>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script>
+    /* ============================================================
+       Single place to update projects. Add an entry here and it
+       appears in Selected Work and the detail dialog.
+       Only fields with a known value are shown in the dialog —
+       leave a field out rather than guessing it.
+       ============================================================ */
+    var PROJECTS = [
+      { id:"showreel", title:"Rohit Saraf — Showreel", cat:"Showreel", cats:[],
+        desc:"A single cut across Rohit's editing, motion graphics, cinematography and brand work.",
+        role:"Editor / motion designer / cinematographer", format:"Showreel",
+        video:"assets/showreel-v2.mp4", poster:"assets/hero-showreel-poster.jpg", shape:"wide", hidden:true },
+
+      { id:"grothmantra", title:"Grothmantra — Fragrance Product Reel", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"A vertical reel from Rohit's work for Grothmantra during approximately six months of jobs for the brand in 2026.",
+        format:"Vertical reel",
+        video:"assets/grothmantra-reel-v2.mp4", poster:"assets/grothmantra-reel-poster.jpg", shape:"tall",
+        alt:"Still from the Grothmantra fragrance product reel: a presenter speaking to camera with a perfume bottle graphic in front of him" },
+
+      { id:"ugc", title:"UGC Talking-Head Reel — Captioned Social Edit", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"Vertical UGC-style video with Rohit speaking to camera, captioned for social feeds, around a product and business-support theme.",
+        role:"UGC creator / video editor", format:"Vertical UGC video",
+        video:"assets/ugc-content-video-v2.mp4", poster:"assets/ugc-content-video-poster.jpg", shape:"tall",
+        alt:"Still from the UGC talking-head reel: Rohit speaking to camera with on-screen captions" },
+
+      { id:"shop-buildup", title:"Deepak Jewellers — Shop Build-Up Animation", cat:"Commercial & Brand Work", cats:["commercial","motion"],
+        desc:"Short animation of the Deepak Jewellers storefront building up from an empty frame to the finished shop, complete with signage and jewellery panels.",
+        role:"Motion designer", format:"Shop build-up animation",
+        video:"assets/deepak-jewellers-shop-buildup-v2.mp4", poster:"assets/deepak-jewellers-shop-buildup-poster.jpg", shape:"wide",
+        alt:"Still from the Deepak Jewellers shop build-up animation: the finished storefront with signage and jewellery panels" },
+
+      { id:"deepak-ring", title:"Deepak Jewellers — Gold Statement Ring Reel", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"Vertical product reel for Deepak Jewellers built around a close-up of an ornate gold ring on a dark surface, with on-screen text.",
+        format:"Vertical product reel",
+        video:"assets/deepak-jewellers-ring-reel-v2.mp4", poster:"assets/deepak-jewellers-ring-reel-poster.jpg", shape:"tall",
+        alt:"Still from the Deepak Jewellers gold statement ring reel: an ornate gold ring with red stone detail on a dark surface" },
+
+      { id:"deepak-jhumka", title:"Deepak Jewellers — Gold Jhumka Earrings Reel", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"Vertical product reel for Deepak Jewellers, Mandla, showing a pair of gold jhumka earrings in close-up.",
+        format:"Vertical product reel",
+        video:"assets/deepak-jewellers-jhumka-reel-v2.mp4", poster:"assets/deepak-jewellers-jhumka-reel-poster.jpg", shape:"tall",
+        alt:"Still from the Deepak Jewellers gold jhumka earrings reel: a pair of gold jhumka earrings in a presentation box" },
+
+      { id:"yb-detail", title:"Young & Billionaire — Garment Detail Fashion Reel", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"Fashion edit focused on clothing details. Shown with the brand's permission.",
+        role:"Video editor", format:"Vertical fashion edit",
+        video:"assets/young-billionaire-detail-v2.mp4", poster:"assets/young-billionaire-detail-poster.jpg", shape:"tall",
+        alt:"Still from the Young & Billionaire garment detail fashion reel: black bow-detail dress on a mannequin beside a window" },
+
+      { id:"yb-unboxing", title:"Young & Billionaire — Unboxing Reel", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"Vertical unboxing reel for Young & Billionaire: the branded purple-and-white box opening to tissue paper and a folded black logo top with its tag, then closing again.",
+        role:"Video editor", format:"Vertical unboxing reel",
+        video:"assets/young-billionaire-unboxing-v2.mp4", poster:"assets/young-billionaire-unboxing-poster.jpg", shape:"tall",
+        alt:"Still from the Young & Billionaire unboxing reel: hands on the branded purple-and-white Young & Billionaire box" },
+
+      { id:"quality", title:"Quality Q Shop — Plum Skincare Social Creatives", cat:"Commercial & Brand Work", cats:["commercial"],
+        desc:"Promotional and social media creatives for retail products. Selected pieces shown.",
+        format:"Social media creatives",
+        poster:"assets/quality-q-shop-1.jpg", shape:"square",
+        images:[
+          {src:"assets/quality-q-shop-1.jpg", alt:"Quality Q Shop creative: 20% off Plum face washes"},
+          {src:"assets/quality-q-shop-2.jpg", alt:"Quality Q Shop creative: 20% off Plum BodyLovin' Vanilla Caramello body lotion"}
+        ],
+        alt:"Quality Q Shop social creative for Plum face washes" },
+
+      { id:"spotify", title:"Spotify UI — Motion Graphics Concept", cat:"Motion Graphics & After Effects", cats:["motion"],
+        desc:"Short UI animation experiment built around a music-player interface.",
+        format:"UI animation",
+        poster:"assets/spotify-ui-poster.jpg", shape:"wide",
+        alt:"Still from the Spotify UI motion graphics concept" },
+
+      { id:"airpods", title:"AirPods — 3D Camera Motion Concept", cat:"Motion Graphics & After Effects", cats:["motion"],
+        desc:"Vertical motion-graphics piece built around AirPods with 3D-camera-style movement.",
+        format:"Vertical motion piece",
+        video:"assets/airpods-motion-v2.mp4", poster:"assets/airpods-motion-poster.jpg", shape:"tall",
+        alt:"Still from the AirPods 3D camera motion concept" },
+
+      { id:"mask", title:"Psychedelic Masking — Compositing Study", cat:"Motion Graphics & After Effects", cats:["motion"],
+        desc:"Isolated subject composited over psychedelic textures and nature imagery.",
+        role:"Motion designer", format:"Motion graphics piece",
+        video:"assets/object-masking-v2.mp4", poster:"assets/object-masking-poster.jpg", shape:"wide",
+        alt:"Still from the psychedelic masking compositing study" },
+
+      { id:"fashion-1", title:"Fashion Walk — Editorial Model Reel", cat:"Commercial & Brand Work", cats:["commercial","reels"],
+        desc:"Vertical fashion clip: two models walking toward camera in a hotel-style interior.",
+        role:"Videographer", format:"Vertical fashion clip",
+        video:"assets/fashion-walk-1-v2.mp4", poster:"assets/fashion-walk-1-poster.jpg", shape:"tall",
+        alt:"Still from the Fashion Walk editorial model reel" }
+    ];
+
+    var byId = {};
+    PROJECTS.forEach(function(p){ byId[p.id] = p; });
+
+    var PLAY_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+
+    function el(tag, cls, html){
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (html != null) n.innerHTML = html;
+      return n;
+    }
+
+    /* ---------- Selected Work card videos (inline autoplay) ----------
+       Cards with a video play it right in the grid — muted, looping,
+       inline — so nobody has to click just to see the work move.
+       A file loads only when its card nears the viewport, playback
+       runs only while the card is on screen, and everything pauses
+       behind the project dialog. Reduced motion and Data Saver keep
+       the poster still. Clicking a card still opens the dialog with
+       sound and controls. */
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var saveData = !!(navigator.connection && navigator.connection.saveData);
+    var cardVideosAllowed = !reduceMotion && !saveData && "IntersectionObserver" in window;
+    var cardVideos = [];
+    var projectDialogOpen = false;
+
+    function loadCardVideo(v){
+      if (!v.getAttribute("src")){
+        v.preload = "auto";
+        v.src = v.getAttribute("data-src");
+      }
+    }
+    function playCardVideo(v){
+      if (projectDialogOpen || document.hidden || !v.isConnected) return;
+      loadCardVideo(v);
+      var pr = v.play();
+      if (pr && pr.catch) pr.catch(function(){});
+    }
+    function pauseAllCardVideos(){
+      cardVideos.forEach(function(v){ if (!v.paused) v.pause(); });
+    }
+    function resumeCardVideos(){
+      cardVideos.forEach(function(v){ if (v._inView) playCardVideo(v); });
+    }
+
+    /* speaker button on each playing card: sound for that card only.
+       Unmuting one card mutes every other, so two reels never talk
+       over each other. Default stays muted autoplay. */
+    var SOUND_OFF_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="m16.5 9.5 5 5M21.5 9.5l-5 5"/></svg>';
+    var SOUND_ON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>';
+
+    function setCardSound(v, on){
+      v.muted = !on;
+      if (on) v.volume = 1;
+      var b = v._soundBtn;
+      if (b){
+        b.innerHTML = on ? SOUND_ON_SVG : SOUND_OFF_SVG;
+        b.classList.toggle("is-on", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        b.setAttribute("aria-label", (on ? "Mute " : "Turn sound on for ") + (v._title || "this video"));
+      }
+      if (on){
+        cardVideos.forEach(function(o){
+          if (o !== v && !o.muted) setCardSound(o, false);
+        });
+      }
+    }
+    function muteAllCardVideos(){
+      cardVideos.forEach(function(v){ if (!v.muted) setCardSound(v, false); });
+    }
+
+    /* near the viewport: start fetching so playback is ready on arrival */
+    var cardNearObserver = cardVideosAllowed ? new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          loadCardVideo(en.target);
+          cardNearObserver.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: "240px 0px" }) : null;
+
+    /* on screen: play; scrolled away: pause (battery and data) */
+    var cardViewObserver = cardVideosAllowed ? new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        var v = en.target;
+        v._inView = en.isIntersecting && en.intersectionRatio >= 0.2;
+        if (v._inView) playCardVideo(v);
+        else {
+          if (!v.paused) v.pause();
+          if (!v.muted) setCardSound(v, false);
+        }
+      });
+    }, { threshold: [0, 0.2] }) : null;
+
+    document.addEventListener("visibilitychange", function(){
+      if (document.hidden) pauseAllCardVideos();
+      else resumeCardVideos();
+    });
+
+    /* ---------- Selected Work grid + filters ---------- */
+    var grid = document.getElementById("work-grid");
+
+    function renderGrid(filter){
+      /* release the previous cards' videos before replacing them, so
+         filtered-out cards stop downloading and decoding */
+      cardVideos.forEach(function(v){
+        if (cardNearObserver) cardNearObserver.unobserve(v);
+        if (cardViewObserver) cardViewObserver.unobserve(v);
+        v.pause();
+        v.removeAttribute("src");
+        v.load();
+      });
+      cardVideos = [];
+      grid.innerHTML = "";
+      PROJECTS.filter(function(p){
+        return !p.hidden && (filter === "all" || p.cats.indexOf(filter) !== -1);
+      }).forEach(function(p, i){
+        /* a div with role=button, not a <button>: the speaker control
+           inside must be a real button of its own, and buttons cannot
+           nest inside buttons */
+        var card = el("div", "card depth-" + "abcd"[i % 4] + (p.shape === "wide" ? " wide" : p.shape === "square" ? " square" : ""));
+        card.setAttribute("role", "button");
+        card.tabIndex = 0;
+        card.style.setProperty("--i", Math.min(i, 8));
+        card.setAttribute("aria-label", "Open project: " + p.title);
+        var thumb = el("span", "thumb");
+        thumb.style.display = "block";
+        var img = el("img");
+        img.src = p.poster; img.alt = p.alt || ""; img.loading = "lazy";
+        thumb.appendChild(img);
+        var cv = null;
+        if (p.video && cardVideosAllowed){
+          cv = el("video", "card-video");
+          cv.muted = true; cv.defaultMuted = true; cv.loop = true; cv.playsInline = true;
+          cv.setAttribute("muted", "");
+          cv.setAttribute("loop", "");
+          cv.setAttribute("playsinline", "");
+          cv.setAttribute("webkit-playsinline", "");
+          cv.setAttribute("aria-hidden", "true");
+          cv.tabIndex = -1;
+          cv.preload = "none";
+          cv.poster = p.poster;
+          cv.setAttribute("data-src", p.video);
+          cv.addEventListener("playing", function(){ cv.classList.add("is-playing"); });
+          cv.addEventListener("error", function(){ cv.classList.remove("is-playing"); }, true);
+          thumb.appendChild(cv);
+        }
+        thumb.appendChild(el("span", "chip", p.video ? "Watch" : "View"));
+        if (p.video) thumb.appendChild(el("span", "play-chip", PLAY_SVG));
+        if (cv){
+          cv._title = p.title;
+          var soundBtn = el("button", "sound-chip", SOUND_OFF_SVG);
+          soundBtn.type = "button";
+          soundBtn.setAttribute("aria-pressed", "false");
+          soundBtn.setAttribute("aria-label", "Turn sound on for " + p.title);
+          cv._soundBtn = soundBtn;
+          soundBtn.addEventListener("click", function(e){
+            e.stopPropagation();
+            if (cv.muted){
+              loadCardVideo(cv);
+              setCardSound(cv, true);
+              var pr = cv.play();
+              if (pr && pr.catch) pr.catch(function(){ setCardSound(cv, false); });
+            } else {
+              setCardSound(cv, false);
+            }
+          });
+          thumb.appendChild(soundBtn);
+        }
+        card.appendChild(thumb);
+        var meta = el("span", "meta");
+        meta.style.display = "grid";
+        meta.appendChild(el("span", "cat", p.cat));
+        meta.appendChild(el("h3", null, p.title));
+        meta.appendChild(el("p", null, p.desc));
+        card.appendChild(meta);
+        card.addEventListener("click", function(e){
+          if (e.target.closest && e.target.closest(".sound-chip")) return;
+          openProject(p.id);
+        });
+        card.addEventListener("keydown", function(e){
+          if (e.target !== card) return;
+          if (e.key === "Enter" || e.key === " "){
+            e.preventDefault();
+            openProject(p.id);
+          }
+        });
+        grid.appendChild(card);
+        if (cv){
+          cardVideos.push(cv);
+          cardNearObserver.observe(cv);
+          cardViewObserver.observe(cv);
+        }
+      });
+    }
+    renderGrid("all");
+
+    document.querySelectorAll(".filters button").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        document.querySelectorAll(".filters button").forEach(function(b){
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        renderGrid(btn.getAttribute("data-filter"));
+      });
+    });
+
+    /* ---------- Project dialog ---------- */
+    var dialog = document.getElementById("project-dialog");
+    var dMedia = document.getElementById("dialog-media");
+    var dCat = document.getElementById("dialog-cat");
+    var dTitle = document.getElementById("dialog-title");
+    var dDesc = document.getElementById("dialog-desc");
+    var dSpec = document.getElementById("dialog-spec");
+    var dThumbs = document.getElementById("dialog-thumbs");
+    var dActions = document.getElementById("dialog-actions");
+
+    function specRow(term, value){
+      var row = el("div");
+      row.appendChild(el("dt", null, term));
+      var dd = el("dd");
+      dd.textContent = value;
+      row.appendChild(dd);
+      return row;
+    }
+
+    var SOUND_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>';
+
+    function stopDialogVideo(){
+      var v = dMedia.querySelector("video");
+      if (v){ v.pause(); v.removeAttribute("src"); v.load(); }
+    }
+
+    function openProject(id){
+      var p = byId[id]; if (!p) return;
+      /* card videos pause (and mute) behind the dialog; they resume on close */
+      projectDialogOpen = true;
+      pauseAllCardVideos();
+      muteAllCardVideos();
+      stopDialogVideo();
+      dMedia.innerHTML = ""; dThumbs.innerHTML = ""; dActions.innerHTML = "";
+      dMedia.className = "dialog-media is-" + (p.shape || "wide");
+      dCat.textContent = p.cat;
+      dTitle.textContent = p.title;
+      dDesc.textContent = p.desc;
+
+      var startVideo = null;
+      if (p.video){
+        var wrap = el("div", "video-wrap");
+        var v = el("video");
+        v.controls = true; v.playsInline = true; v.preload = "auto";
+        v.setAttribute("playsinline", "");
+        v.setAttribute("webkit-playsinline", "");
+        v.poster = p.poster; v.src = p.video;
+        v.setAttribute("aria-label", p.title + " video");
+        v.load();
+
+        var soundBtn = el("button", "sound-btn", SOUND_SVG + "<span>Tap for sound</span>");
+        soundBtn.type = "button";
+        soundBtn.hidden = true;
+        soundBtn.setAttribute("aria-label", "Turn sound on");
+
+        var overlay = el("div", "video-overlay");
+        var bigPlay = el("button", "big-play", PLAY_SVG);
+        bigPlay.type = "button";
+        bigPlay.hidden = true;
+        bigPlay.setAttribute("aria-label", "Play video with sound");
+        overlay.appendChild(bigPlay);
+        var loading = el("div", "video-loading", "Loading video…");
+        loading.hidden = true;
+        overlay.appendChild(loading);
+
+        function playWithSound(){
+          v.muted = false; v.volume = 1;
+          if (v.ended) v.currentTime = 0;
+          var pr = v.play();
+          if (pr && pr.catch) pr.catch(function(){
+            v.muted = true;
+            soundBtn.hidden = false;
+            var pr2 = v.play();
+            if (pr2 && pr2.catch) pr2.catch(function(){ bigPlay.hidden = false; });
+          });
+        }
+        bigPlay.addEventListener("click", playWithSound);
+        soundBtn.addEventListener("click", playWithSound);
+        v.addEventListener("loadedmetadata", function(){
+          if (v.videoWidth && v.videoHeight){
+            wrap.style.aspectRatio = v.videoWidth + " / " + v.videoHeight;
+          }
+        });
+        v.addEventListener("waiting", function(){ loading.hidden = false; });
+        v.addEventListener("error", function(){
+          loading.hidden = true;
+          if (dialog.open && v.isConnected) bigPlay.hidden = false;
+        }, true);
+        v.addEventListener("playing", function(){
+          bigPlay.hidden = true;
+          loading.hidden = true;
+          soundBtn.hidden = !v.muted;
+        });
+        v.addEventListener("pause", function(){
+          if (dialog.open && v.isConnected) bigPlay.hidden = false;
+        });
+        v.addEventListener("ended", function(){ bigPlay.hidden = false; });
+        v.addEventListener("volumechange", function(){
+          soundBtn.hidden = !v.muted;
+        });
+
+        wrap.appendChild(v);
+        wrap.appendChild(soundBtn);
+        wrap.appendChild(overlay);
+        dMedia.appendChild(wrap);
+
+        startVideo = function(){
+          /* The hero background loop must not compete for bandwidth/CPU. */
+          var hv = document.getElementById("hero-video");
+          if (hv) hv.pause();
+          /* Try with sound first (this runs inside the click that opened
+             the dialog, after showModal). If the browser/webview blocks
+             sound-on autoplay, fall back to muted autoplay with a clear
+             "Tap for sound" button; if even that is blocked, show the
+             large play button. */
+          loading.hidden = false;
+          playWithSound();
+          /* If data arrives after an early blocked/stalled play(), retry
+             once the browser says it can actually play. */
+          v.addEventListener("canplay", function retry(){
+            v.removeEventListener("canplay", retry);
+            if (dialog.open && v.isConnected && v.paused && v.currentTime === 0) playWithSound();
+          });
+          setTimeout(function(){
+            if (dialog.open && v.isConnected && v.paused && v.readyState >= 2){
+              loading.hidden = true;
+              bigPlay.hidden = false;
+            }
+          }, 4000);
+        };
+      } else if (p.images && p.images.length){
+        var main = el("img");
+        main.src = p.images[0].src; main.alt = p.images[0].alt;
+        dMedia.appendChild(main);
+        p.images.forEach(function(im, i){
+          var b = el("button");
+          b.type = "button";
+          b.setAttribute("aria-label", "Show creative " + (i + 1) + ": " + im.alt);
+          b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+          var t = el("img"); t.src = im.src; t.alt = ""; t.loading = "lazy";
+          b.appendChild(t);
+          b.addEventListener("click", function(){
+            main.src = im.src; main.alt = im.alt;
+            dThumbs.querySelectorAll("button").forEach(function(x){
+              x.setAttribute("aria-pressed", x === b ? "true" : "false");
+            });
+          });
+          dThumbs.appendChild(b);
+        });
+      } else if (p.poster){
+        var still = el("img");
+        still.src = p.poster; still.alt = p.alt || "";
+        dMedia.appendChild(still);
+      }
+
+      dSpec.innerHTML = "";
+      if (p.role) dSpec.appendChild(specRow("Role", p.role));
+      if (p.format) dSpec.appendChild(specRow("Format", p.format));
+
+      var closeBtn = el("button", "btn btn-solid", "Close");
+      closeBtn.type = "button";
+      closeBtn.addEventListener("click", function(){ dialog.close(); });
+      dActions.appendChild(closeBtn);
+
+      if (!dialog.open) dialog.showModal();
+      dialog.scrollTop = 0;
+      if (startVideo) startVideo();
+    }
+
+    document.querySelectorAll("[data-open-project]").forEach(function(b){
+      b.addEventListener("click", function(){ openProject(b.getAttribute("data-open-project")); });
+    });
+    document.getElementById("dialog-close").addEventListener("click", function(){ dialog.close(); });
+    dialog.addEventListener("click", function(e){ if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener("close", function(){
+      stopDialogVideo();
+      dMedia.innerHTML = "";
+      projectDialogOpen = false;
+      resumeCardVideos();
+      var hv = document.getElementById("hero-video");
+      var heroEl = document.querySelector(".hero");
+      if (hv && heroEl && !reduce){
+        var r = heroEl.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < window.innerHeight) hv.play().catch(function(){});
+      }
+    });
+
+    /* ---------- Photography lightbox ---------- */
+    var lb = document.getElementById("lightbox");
+    var lbImg = document.getElementById("lightbox-img");
+    var lbCaption = document.getElementById("lightbox-caption");
+    var lbCount = document.getElementById("lightbox-count");
+    var photos = Array.prototype.slice.call(document.querySelectorAll(".photo-btn"));
+    var lbIndex = 0;
+
+    function showPhoto(i){
+      lbIndex = (i + photos.length) % photos.length;
+      var btn = photos[lbIndex];
+      var img = btn.querySelector("img");
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCaption.textContent = btn.getAttribute("data-caption") || img.alt;
+      lbCount.textContent = (lbIndex + 1) + " / " + photos.length;
+    }
+    photos.forEach(function(btn, i){
+      btn.addEventListener("click", function(){
+        showPhoto(i);
+        if (!lb.open) lb.showModal();
+      });
+    });
+    document.getElementById("lb-prev").addEventListener("click", function(){ showPhoto(lbIndex - 1); });
+    document.getElementById("lb-next").addEventListener("click", function(){ showPhoto(lbIndex + 1); });
+    document.getElementById("lb-close").addEventListener("click", function(){ lb.close(); });
+    document.getElementById("lb-full").addEventListener("click", function(){
+      if (document.fullscreenElement) { document.exitFullscreen().catch(function(){}); }
+      else if (lb.requestFullscreen) { lb.requestFullscreen().catch(function(){}); }
+    });
+    lb.addEventListener("click", function(e){ if (e.target === lb) lb.close(); });
+    document.addEventListener("keydown", function(e){
+      if (!lb.open) return;
+      if (e.key === "ArrowLeft") showPhoto(lbIndex - 1);
+      if (e.key === "ArrowRight") showPhoto(lbIndex + 1);
+    });
+    var touchX = null;
+    lb.addEventListener("touchstart", function(e){ touchX = e.changedTouches[0].clientX; }, {passive:true});
+    lb.addEventListener("touchend", function(e){
+      if (touchX == null) return;
+      var dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 48) showPhoto(lbIndex + (dx < 0 ? 1 : -1));
+      touchX = null;
+    }, {passive:true});
+
+    /* ---------- Reveal on scroll ---------- */
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduce && "IntersectionObserver" in window){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+        });
+      }, {threshold: 0.12});
+      document.querySelectorAll(".reveal").forEach(function(n){ io.observe(n); });
+    } else {
+      document.querySelectorAll(".reveal").forEach(function(n){ n.classList.add("in"); });
+    }
+
+    /* ---------- Hero showreel background + header state ---------- */
+    var header = document.getElementById("site-header");
+    var hero = document.querySelector(".hero");
+    var heroVideo = document.getElementById("hero-video");
+    function syncHeader(){
+      var limit = hero ? hero.offsetHeight - 90 : 0;
+      header.classList.toggle("at-top", window.scrollY < limit);
+    }
+    syncHeader();
+    window.addEventListener("scroll", syncHeader, {passive:true});
+    window.addEventListener("resize", syncHeader);
+    if (heroVideo && !reduce && "IntersectionObserver" in window){
+      new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if (en.isIntersecting && !dialog.open){ heroVideo.play().catch(function(){}); }
+          else { heroVideo.pause(); }
+        });
+      }, {threshold: 0.05}).observe(hero);
+    }
+
+    /* ============================================================
+       3D-feel layer: hero parallax, card/photo tilt, background-word
+       scroll parallax, magnetic buttons. Vanilla, transform-only,
+       rAF-throttled. Fine-pointer only for hover effects; touch
+       keeps scroll parallax. Fully off under reduced motion.
+       ============================================================ */
+    (function(){
+      if (reduce) return;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+      /* --- oversized background words --- */
+      var words = [
+        [".intro", "Intro", false],
+        ["#work", "Work", false],
+        ["#photography", "Photo", true],
+        ["#about", "About", false],
+        ['section[aria-labelledby="skills-title"]', "Skills", true],
+        ["#contact", "Contact", false]
+      ];
+      var parEls = [];
+      words.forEach(function(w){
+        var sec = document.querySelector(w[0]);
+        if (!sec) return;
+        sec.classList.add("has-bg-word");
+        var s = el("span", "bg-word" + (w[2] ? " left" : ""), w[1]);
+        s.setAttribute("aria-hidden", "true");
+        sec.insertBefore(s, sec.firstChild);
+        parEls.push({ node: s, factor: 0.16 });
+      });
+
+      /* --- timeline stagger --- */
+      if ("IntersectionObserver" in window){
+        var tio = new IntersectionObserver(function(entries){
+          entries.forEach(function(en){
+            if (en.isIntersecting){ en.target.classList.add("in"); tio.unobserve(en.target); }
+          });
+        }, {threshold: 0.15, rootMargin: "0px 0px 8% 0px"});
+        document.querySelectorAll(".timeline li").forEach(function(li, i){
+          li.classList.add("reveal");
+          li.style.setProperty("--d", (i * 90) + "ms");
+          tio.observe(li);
+        });
+      }
+
+      /* --- scroll parallax (hero + background words), rAF-throttled --- */
+      var ticking = false;
+      function onScrollFrame(){
+        ticking = false;
+        var vh = window.innerHeight;
+        var mobile = window.innerWidth <= 680;
+        if (hero){
+          var hr = hero.getBoundingClientRect();
+          if (hr.bottom > 0 && hr.top < vh){
+            var hs = Math.min(window.scrollY, hero.offsetHeight) * (mobile ? 0.3 : 0.16);
+            hero.style.setProperty("--hs", hs.toFixed(1) + "px");
+          }
+        }
+        parEls.forEach(function(p){
+          var r = p.node.parentElement.getBoundingClientRect();
+          if (r.bottom < -80 || r.top > vh + 80) return;
+          var offset = (r.top + r.height / 2 - vh / 2) * -p.factor * (mobile ? 1.7 : 1);
+          p.node.style.setProperty("--par", offset.toFixed(1) + "px");
+        });
+      }
+      function queueScroll(){
+        if (!ticking){ ticking = true; requestAnimationFrame(onScrollFrame); }
+      }
+      window.addEventListener("scroll", queueScroll, {passive: true});
+      window.addEventListener("resize", queueScroll);
+      onScrollFrame();
+
+      if (!fine) return; /* touch: scroll parallax only, no hover/gyro */
+
+      /* --- hero mouse parallax with smoothed lerp --- */
+      if (hero){
+        var glow = el("div", "hero-glow");
+        glow.setAttribute("aria-hidden", "true");
+        hero.appendChild(glow);
+        var tx = 0, ty = 0, cx = 0, cy = 0, rafId = null, heroActive = false;
+        function heroLoop(){
+          cx += (tx - cx) * 0.055;
+          cy += (ty - cy) * 0.055;
+          hero.style.setProperty("--mx", cx.toFixed(4));
+          hero.style.setProperty("--my", cy.toFixed(4));
+          if (heroActive || Math.abs(tx - cx) > 0.001 || Math.abs(ty - cy) > 0.001){
+            rafId = requestAnimationFrame(heroLoop);
+          } else { rafId = null; }
+        }
+        function kick(){ if (!rafId) rafId = requestAnimationFrame(heroLoop); }
+        hero.addEventListener("pointermove", function(e){
+          if (e.pointerType !== "mouse") return;
+          var r = hero.getBoundingClientRect();
+          tx = ((e.clientX - r.left) / r.width) * 2 - 1;
+          ty = ((e.clientY - r.top) / r.height) * 2 - 1;
+          hero.style.setProperty("--gx", (e.clientX - r.left) + "px");
+          hero.style.setProperty("--gy", (e.clientY - r.top) + "px");
+          hero.classList.add("glow-on");
+          heroActive = true; kick();
+        }, {passive: true});
+        hero.addEventListener("pointerleave", function(){
+          tx = 0; ty = 0; heroActive = false;
+          hero.classList.remove("glow-on"); kick();
+        });
+      }
+
+      /* --- generic tilt: cards, photos, about frame --- */
+      function addTilt(node, maxDeg, lift){
+        var raf = null, lastEvent = null;
+        node.addEventListener("pointermove", function(e){
+          if (e.pointerType !== "mouse") return;
+          lastEvent = e;
+          if (raf) return;
+          raf = requestAnimationFrame(function(){
+            raf = null;
+            var r = node.getBoundingClientRect();
+            var px = ((lastEvent.clientX - r.left) / r.width) * 2 - 1;
+            var py = ((lastEvent.clientY - r.top) / r.height) * 2 - 1;
+            px = Math.max(-1, Math.min(1, px));
+            py = Math.max(-1, Math.min(1, py));
+            node.classList.add("tilting");
+            node.style.setProperty("--ry", (px * maxDeg).toFixed(2) + "deg");
+            node.style.setProperty("--rx", (py * -maxDeg * (node.classList.contains("about-media") ? 0.55 : 0.8)).toFixed(2) + "deg");
+            node.style.setProperty("--px", px.toFixed(3));
+            node.style.setProperty("--py", py.toFixed(3));
+            if (lift) node.style.setProperty("--lift", "-7px");
+          });
+        }, {passive: true});
+        node.addEventListener("pointerleave", function(){
+          node.classList.remove("tilting");
+          node.style.removeProperty("--rx");
+          node.style.removeProperty("--ry");
+          node.style.removeProperty("--px");
+          node.style.removeProperty("--py");
+          node.style.removeProperty("--lift");
+        });
+      }
+      /* cards are re-rendered on filter: delegate via observer-free
+         rebinding on grid mutation */
+      function bindCards(){
+        grid.querySelectorAll(".card:not([data-tilt])").forEach(function(c){
+          c.setAttribute("data-tilt", "1");
+          addTilt(c, 6, true);
+        });
+      }
+      bindCards();
+      new MutationObserver(bindCards).observe(grid, {childList: true});
+      document.querySelectorAll(".photo-btn").forEach(function(b){ addTilt(b, 4, false); });
+      var aboutMedia = document.querySelector(".about-media");
+      if (aboutMedia) addTilt(aboutMedia, 5, false);
+
+      /* --- magnetic buttons (max ~4px) --- */
+      document.querySelectorAll(".btn").forEach(function(btn){
+        btn.addEventListener("pointermove", function(e){
+          if (e.pointerType !== "mouse") return;
+          var r = btn.getBoundingClientRect();
+          var dx = (e.clientX - (r.left + r.width / 2)) / r.width;
+          var dy = (e.clientY - (r.top + r.height / 2)) / r.height;
+          btn.classList.add("magnet");
+          btn.style.setProperty("--bx", (dx * 7).toFixed(1) + "px");
+          btn.style.setProperty("--by", (dy * 5).toFixed(1) + "px");
+        }, {passive: true});
+        btn.addEventListener("pointerleave", function(){
+          btn.classList.remove("magnet");
+          btn.style.removeProperty("--bx");
+          btn.style.removeProperty("--by");
+        });
+      });
+    })();
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* ============================================================
+       FULL 3D scroll experience.
+       A lightweight canvas 3D scene — an editor's workspace of
+       floating timeline panels, app tiles, graph-editor curves
+       and timeline lanes in charcoal + electric blue — sits
+       fixed behind the page.
+       Scrolling dollies a smoothed camera forward through the
+       space — with velocity-based FOV/bank for speed sensation —
+       while each section plane tilts, scales and recedes with
+       its scroll position. Mouse sway adds camera parallax.
+       Pauses while a dialog/lightbox is open; fully off under
+       prefers-reduced-motion; lighter on small screens.
+       ============================================================ */
+    (function(){
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      var canvas = document.createElement("canvas");
+      canvas.id = "depth-canvas";
+      canvas.setAttribute("aria-hidden", "true");
+      var vignette = document.createElement("div");
+      vignette.id = "depth-vignette";
+      vignette.setAttribute("aria-hidden", "true");
+      var progressBar = document.createElement("div");
+      progressBar.id = "scroll-progress";
+      progressBar.setAttribute("aria-hidden", "true");
+      document.body.insertBefore(vignette, document.body.firstChild);
+      document.body.insertBefore(canvas, document.body.firstChild);
+      document.body.appendChild(progressBar);
+
+      var dialog = document.getElementById("project-dialog");
+      var lightbox = document.getElementById("lightbox");
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      var mobile = window.innerWidth <= 680;
+
+      /* ---------- tiny mat4 helpers (column-major) ---------- */
+      function ident(){ return [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]; }
+      function mul(a, b){
+        var o = new Array(16);
+        for (var c = 0; c < 4; c++) for (var r = 0; r < 4; r++){
+          o[c*4+r] = a[r]*b[c*4] + a[4+r]*b[c*4+1] + a[8+r]*b[c*4+2] + a[12+r]*b[c*4+3];
+        }
+        return o;
+      }
+      function persp(fov, aspect, near, far){
+        var f = 1 / Math.tan(fov / 2), nf = 1 / (near - far);
+        return [f/aspect,0,0,0, 0,f,0,0, 0,0,(far+near)*nf,-1, 0,0,2*far*near*nf,0];
+      }
+      function trans(x, y, z){ var m = ident(); m[12] = x; m[13] = y; m[14] = z; return m; }
+      function rotX(a){ var c = Math.cos(a), s = Math.sin(a);
+        return [1,0,0,0, 0,c,s,0, 0,-s,c,0, 0,0,0,1]; }
+      function rotY(a){ var c = Math.cos(a), s = Math.sin(a);
+        return [c,0,-s,0, 0,1,0,0, s,0,c,0, 0,0,0,1]; }
+      function rotZ(a){ var c = Math.cos(a), s = Math.sin(a);
+        return [c,s,0,0, -s,c,0,0, 0,0,1,0, 0,0,0,1]; }
+      function clamp(v, lo, hi){ return Math.max(lo, Math.min(hi, v)); }
+
+      /* ============================================================
+         EDITING-THEMED BACKGROUND (experiment, 20 Dec 2026)
+         A professional editor's 3D workspace behind the page:
+         floating timeline panels (ruler + timecode, clip tracks,
+         keyframe diamonds, audio waveform, sweeping playhead),
+         Ae / Pr / Ps / Lr app tiles, graph-editor easing curves,
+         timeline lanes receding along the floor and a playhead
+         gate the scroll camera flies toward. To undo this
+         experiment, restore the previous scene block — nothing
+         outside initScene/drawScene was changed.
+         Canvas 2D, software-projected, so it renders identically
+         on every device.
+         ============================================================ */
+      var ctx2d = null, scene = null;
+      /* restrained AE/Premiere layer colours */
+      var CLIP_COLORS = [
+        [59,130,246],   /* blue   */
+        [139,92,246],   /* purple */
+        [45,190,175],   /* teal   */
+        [100,130,175],  /* slate  */
+        [190,95,145],   /* muted rose */
+        [205,160,80]    /* muted amber */
+      ];
+      var ROW_LABELS = [
+        ["Titles", "B-roll", "Adjustment", "Music"],
+        ["Logo anim", "Footage", "Colour", "SFX"],
+        ["Lower thirds", "A-roll", "Mask", "Voice"],
+        ["Motion GFX", "Clips", "Grade", "Audio"]
+      ];
+      function initScene(){
+        ctx2d = canvas.getContext("2d");
+        if (!ctx2d){ canvas.remove(); return; }
+        var i, j, x, y, z;
+        /* seeded RNG: the layout is composed, not random clumps */
+        var seed = 20261220;
+        function rnd(){ seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+        scene = { pts: [], glows: [], streaks: [], panels: [], tiles: [],
+                  curves: [], floorClips: [], laneLines: [], ceilTicks: [],
+                  diamonds: [], floorY: mobile ? -6 : -7.5,
+                  ceilY: mobile ? 8.5 : 10, halfW: mobile ? 9 : 20 };
+        /* Portrait viewports see a narrow slice of the world, so on
+           mobile the whole environment is pulled in toward the camera
+           axis — otherwise panels and tiles sit off-screen and the
+           page reads as flat 2D. */
+        var spreadX = mobile ? 11 : 28, spreadY = mobile ? 10 : 15;
+        var count = mobile ? 380 : 460;
+        for (i = 0; i < count; i++){
+          scene.pts.push({
+            x: (rnd()*2 - 1) * spreadX, y: (rnd()*2 - 1) * spreadY,
+            z: 6 - rnd() * 66,
+            s: 0.35 + rnd() * 0.85, a: 0.22 + rnd() * 0.5,
+            pale: rnd() < 0.4
+          });
+        }
+        for (i = 0; i < (mobile ? 26 : 20); i++){
+          scene.glows.push({
+            x: (rnd()*2 - 1) * (mobile ? 9 : 24), y: (rnd()*2 - 1) * 10,
+            z: -32 - rnd() * 30,
+            s: 26 + rnd() * 30, a: (0.045 + rnd() * 0.06) * (mobile ? 1.6 : 1)
+          });
+        }
+        /* speed streaks, like trim-path dashes rushing past */
+        for (i = 0; i < (mobile ? 40 : 44); i++){
+          var sx = mobile
+            ? (2.4 + rnd() * 6.4) * (rnd() < 0.5 ? -1 : 1)
+            : (5 + rnd() * 18) * (rnd() < 0.5 ? -1 : 1);
+          var sy = (rnd()*2 - 1) * 9;
+          var sz = 4 - rnd() * 62;
+          scene.streaks.push([sx, sy, sz, sx, sy, sz - (2.5 + rnd() * 3.5)]);
+        }
+        /* ---- floor: timeline lanes receding into depth ---- */
+        var laneCenters = mobile ? [-7.5,-4.5,-1.5,1.5,4.5,7.5]
+                                 : [-15,-9,-3,3,9,15];
+        var laneW = mobile ? 2.6 : 5.2;
+        laneCenters.forEach(function(cx, li){
+          scene.laneLines.push([cx - laneW/2, scene.floorY, 10, cx - laneW/2, scene.floorY, -76]);
+          scene.laneLines.push([cx + laneW/2, scene.floorY, 10, cx + laneW/2, scene.floorY, -76]);
+          z = 8 - rnd() * 3;
+          while (z > -72){
+            var len = 3.6 + rnd() * 5.4;
+            if (rnd() < 0.82){
+              scene.floorClips.push({
+                x0: cx - laneW/2 + 0.14, x1: cx + laneW/2 - 0.14,
+                z0: z, z1: z - len,
+                c: CLIP_COLORS[(li + Math.floor(rnd() * 3)) % CLIP_COLORS.length]
+              });
+            }
+            z -= len + 0.7 + rnd() * 1.6;
+          }
+        });
+        /* ---- ceiling: faint ruler beams with tick marks ---- */
+        [-0.62, 0.62].forEach(function(fx){
+          var bx = fx * scene.halfW * 1.5;
+          scene.laneLines.push([bx, scene.ceilY, 10, bx, scene.ceilY, -76]);
+          for (z = 8; z >= -72; z -= 4){
+            var tick = (Math.round((8 - z) / 4) % 4 === 0) ? 1.5 : 0.8;
+            scene.ceilTicks.push([bx - tick/2, scene.ceilY, z, bx + tick/2, scene.ceilY, z]);
+          }
+        });
+        /* ---- floating timeline panels ---- */
+        var panelCount = mobile ? 7 : 8;
+        for (i = 0; i < panelCount; i++){
+          var side = i % 2 ? 1 : -1;
+          var w = mobile ? 5.4 + rnd() * 1.5 : 8.6 + rnd() * 2.6;
+          var labels = ROW_LABELS[i % ROW_LABELS.length];
+          var rows = [];
+          for (j = 0; j < 4; j++){
+            var clips = [], cx2 = rnd() * 0.08;
+            while (cx2 < 0.94){
+              var cw = 0.12 + rnd() * 0.3;
+              if (cx2 + cw > 1) cw = 1 - cx2;
+              clips.push({ x: cx2, w: cw,
+                c: CLIP_COLORS[(j + i + Math.floor(rnd() * 2)) % CLIP_COLORS.length] });
+              cx2 += cw + 0.02 + rnd() * 0.09;
+            }
+            var keys = [];
+            var nk = 2 + Math.floor(rnd() * 3);
+            for (var k = 0; k < nk; k++) keys.push(0.08 + rnd() * 0.86);
+            var bars = null;
+            if (j === 3){
+              bars = [];
+              for (var b = 0; b < 38; b++)
+                bars.push(0.18 + Math.abs(Math.sin(b * 0.55 + i)) * 0.55 + rnd() * 0.3);
+            }
+            rows.push({ label: labels[j], clips: clips, keys: keys, bars: bars,
+                        chip: CLIP_COLORS[(j + i) % CLIP_COLORS.length] });
+          }
+          scene.panels.push({
+            x: side * (mobile ? 2.4 + rnd() * 1.5 : 7.4 + rnd() * 3.0),
+            y: (rnd()*2 - 1) * (mobile ? 2.2 : 2.7),
+            z: (mobile ? -3.5 : -4.5) - i * (mobile ? 5.4 : 6.4) - rnd() * 2,
+            w: w, h: w * 0.54,
+            ry: -side * (mobile ? 0.2 + rnd() * 0.16 : 0.34 + rnd() * 0.22),
+            phase: rnd(), tc: i * 7, rows: rows
+          });
+        }
+        /* ---- app tiles: Rohit's real tools, letter marks only ---- */
+        var APPS = [
+          { t: "Ae", c: [153,153,255] },
+          { t: "Pr", c: [140,150,255] },
+          { t: "Ps", c: [49,168,255] },
+          { t: "Lr", c: [80,200,230] }
+        ];
+        var tileCount = mobile ? 6 : 8;
+        for (i = 0; i < tileCount; i++){
+          var tside = i % 2 ? -1 : 1;
+          scene.tiles.push({
+            app: APPS[i % APPS.length],
+            x: tside * (mobile ? 2.3 + rnd() * 1.4 : 5.8 + rnd() * 4.2),
+            y: (2.6 + rnd() * 2.8) * (i % 4 < 2 ? 1 : -1),
+            z: -6 - i * (mobile ? 6.2 : 6.8) - rnd() * 2,
+            s: mobile ? 1.05 + rnd() * 0.4 : 1.55 + rnd() * 0.6,
+            phase: rnd() * Math.PI * 2
+          });
+        }
+        /* ---- graph-editor easing curves ---- */
+        var curveCount = mobile ? 3 : 4;
+        for (i = 0; i < curveCount; i++){
+          var cside = i % 2 ? 1 : -1;
+          scene.curves.push({
+            x: cside * (mobile ? 3 + rnd() * 1.2 : 7.6 + rnd() * 3.4),
+            y: (2.4 + rnd() * 2.4) * (i % 2 ? -1 : 1),
+            z: -12 - i * (mobile ? 11 : 12.5),
+            w: mobile ? 2.5 : 3.6, h: mobile ? 1.7 : 2.3,
+            c: i % 2 ? CLIP_COLORS[2] : CLIP_COLORS[0],
+            phase: rnd() * Math.PI * 2
+          });
+        }
+        /* ---- loose keyframe diamonds drifting in depth ---- */
+        for (i = 0; i < (mobile ? 22 : 28); i++){
+          scene.diamonds.push({
+            x: (rnd()*2 - 1) * (mobile ? 6.5 : 15),
+            y: (rnd()*2 - 1) * 6.5,
+            z: -2 - rnd() * 54,
+            r: 0.1 + rnd() * 0.14,
+            c: CLIP_COLORS[Math.floor(rnd() * 3)],
+            phase: rnd() * Math.PI * 2
+          });
+        }
+      }
+      function drawScene(now, view, fov, sp){
+        var W = canvas.width, H = canvas.height;
+        var focal = (H / 2) / Math.tan(fov / 2);
+        ctx2d.globalCompositeOperation = "source-over";
+        ctx2d.fillStyle = "#0a0c0f";
+        ctx2d.fillRect(0, 0, W, H);
+        ctx2d.globalCompositeOperation = "lighter";
+        function toView(x, y, z){
+          return [
+            view[0]*x + view[4]*y + view[8]*z + view[12],
+            view[1]*x + view[5]*y + view[9]*z + view[13],
+            view[2]*x + view[6]*y + view[10]*z + view[14]
+          ];
+        }
+        function project(v){
+          var d = -v[2];
+          return [W/2 + v[0] * focal / d, H/2 - v[1] * focal / d, d];
+        }
+        function fade(d){ return Math.exp(-d * (mobile ? 0.017 : 0.026)) * Math.min(1, Math.max(0, (d - 0.4) / 2.4)); }
+        function rgba(c, a){ return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + Math.max(0, Math.min(1, a)).toFixed(3) + ")"; }
+        var BLUE = [90,150,255], PALE = [205,226,255];
+        /* polygon through the near plane (Sutherland clip in view space) */
+        function poly3(pts, fillC, fillA, strokeC, strokeA, lw){
+          var vpts = pts.map(function(p){ return toView(p[0], p[1], p[2]); });
+          var out = [];
+          for (var i = 0; i < vpts.length; i++){
+            var cur = vpts[i], prev = vpts[(i + vpts.length - 1) % vpts.length];
+            var curIn = -cur[2] >= 0.8, prevIn = -prev[2] >= 0.8;
+            if (curIn !== prevIn){
+              var t = (-0.8 - prev[2]) / (cur[2] - prev[2]);
+              out.push([prev[0] + (cur[0]-prev[0])*t,
+                        prev[1] + (cur[1]-prev[1])*t, -0.8]);
+            }
+            if (curIn) out.push(cur);
+          }
+          if (out.length < 3) return;
+          ctx2d.beginPath();
+          out.forEach(function(v, i){
+            var p = project(v);
+            if (i) ctx2d.lineTo(p[0], p[1]); else ctx2d.moveTo(p[0], p[1]);
+          });
+          ctx2d.closePath();
+          if (fillC){ ctx2d.fillStyle = rgba(fillC, fillA); ctx2d.fill(); }
+          if (strokeC){
+            ctx2d.strokeStyle = rgba(strokeC, strokeA);
+            ctx2d.lineWidth = lw || Math.max(1, H / 900);
+            ctx2d.stroke();
+          }
+        }
+        function line3(a, b, c, alpha, lw){
+          var va = toView(a[0], a[1], a[2]), vb = toView(b[0], b[1], b[2]);
+          var da = -va[2], db = -vb[2];
+          if (da < 0.8 && db < 0.8) return;
+          if (da < 0.8){
+            var ta = (0.8 - da) / (db - da);
+            va = [va[0] + (vb[0]-va[0])*ta, va[1] + (vb[1]-va[1])*ta, -0.8];
+            da = 0.8;
+          } else if (db < 0.8){
+            var tb = (0.8 - db) / (da - db);
+            vb = [vb[0] + (va[0]-vb[0])*tb, vb[1] + (va[1]-vb[1])*tb, -0.8];
+            db = 0.8;
+          }
+          var pa = project(va), pb = project(vb);
+          ctx2d.strokeStyle = rgba(c, alpha * fade(Math.min(da, db)));
+          ctx2d.lineWidth = lw || Math.max(mobile ? 1.2 : 1, H / (mobile ? 640 : 900));
+          ctx2d.beginPath(); ctx2d.moveTo(pa[0], pa[1]); ctx2d.lineTo(pb[0], pb[1]); ctx2d.stroke();
+        }
+        function text3(p, str, sizeWorld, c, alpha, align){
+          var v = toView(p[0], p[1], p[2]);
+          if (-v[2] < 1.2) return;
+          var pr = project(v);
+          var px = sizeWorld * focal / pr[2];
+          if (px < 4.5 || pr[0] < -80 || pr[0] > W + 80 || pr[1] < -40 || pr[1] > H + 40) return;
+          ctx2d.font = "600 " + px.toFixed(1) + "px 'IBM Plex Mono', monospace";
+          ctx2d.textAlign = align || "center";
+          ctx2d.textBaseline = "middle";
+          ctx2d.fillStyle = rgba(c, alpha * fade(pr[2]));
+          ctx2d.fillText(str, pr[0], pr[1]);
+        }
+        /* rounded-rect outline points in a panel's local 2D space */
+        function rr(x, y, w, h, r){
+          var pts = [], corners = [[x+w-r,y+h-r,0],[x+r,y+h-r,90],[x+r,y+r,180],[x+w-r,y+r,270]];
+          corners.forEach(function(cn){
+            for (var k = 0; k <= 2; k++){
+              var a = (cn[2] + k * 45) * Math.PI / 180;
+              pts.push([cn[0] + Math.cos(a) * r, cn[1] + Math.sin(a) * r]);
+            }
+          });
+          return pts;
+        }
+        function pad2(n){ return (n < 10 ? "0" : "") + n; }
+
+        /* distant glows */
+        scene.glows.forEach(function(g){
+          var v = toView(g.x, g.y, g.z);
+          if (-v[2] < 1) return;
+          var p = project(v);
+          var r = g.s * focal / p[2] * 0.05;
+          if (p[0] < -r || p[0] > W + r || p[1] < -r || p[1] > H + r) return;
+          var grad = ctx2d.createRadialGradient(p[0], p[1], 0, p[0], p[1], r);
+          grad.addColorStop(0, "rgba(50,110,240," + (g.a * fade(p[2])).toFixed(3) + ")");
+          grad.addColorStop(1, "rgba(50,110,240,0)");
+          ctx2d.fillStyle = grad;
+          ctx2d.beginPath(); ctx2d.arc(p[0], p[1], r, 0, Math.PI * 2); ctx2d.fill();
+        });
+
+        /* floor timeline lanes + clip blocks, ceiling ruler */
+        scene.laneLines.forEach(function(L){
+          line3([L[0],L[1],L[2]], [L[3],L[4],L[5]], [64,120,240], mobile ? 0.65 : 0.58);
+        });
+        scene.ceilTicks.forEach(function(L){
+          line3([L[0],L[1],L[2]], [L[3],L[4],L[5]], [110,160,250], 0.4);
+        });
+        scene.floorClips.forEach(function(fc){
+          var vc = toView((fc.x0 + fc.x1)/2, scene.floorY, (fc.z0 + fc.z1)/2);
+          var f = fade(-vc[2]) * (mobile ? 1.25 : 1);
+          poly3([[fc.x0,scene.floorY,fc.z0],[fc.x1,scene.floorY,fc.z0],
+                 [fc.x1,scene.floorY,fc.z1],[fc.x0,scene.floorY,fc.z1]],
+                fc.c, 0.24 * f, fc.c, 0.62 * f);
+        });
+        scene.streaks.forEach(function(L){
+          line3([L[0],L[1],L[2]], [L[3],L[4],L[5]], [140,185,255], 0.38);
+        });
+
+        /* ---- timeline panels, far to near ---- */
+        scene.panels.slice().sort(function(a, b){ return a.z - b.z; }).forEach(function(p){
+          var bob = Math.sin(now * 0.00045 + p.phase * 6.28) * 0.22;
+          var ry = p.ry + Math.sin(now * 0.00035 + p.phase * 6.28) * 0.045;
+          var cos = Math.cos(ry), sin = Math.sin(ry);
+          function pt(lx, ly){ return [p.x + lx * cos, p.y + bob + ly, p.z - lx * sin]; }
+          var vc = toView(p.x, p.y + bob, p.z);
+          var d = -vc[2];
+          if (d < 1.6) return;
+          var f = fade(d) * (mobile ? 1.55 : 1.35);
+          var pw = p.w, ph = p.h, x0 = -pw/2, y0 = -ph/2;
+          var lw = Math.max(mobile ? 1.3 : 1.1, H / (mobile ? 560 : 820));
+          function lpoly(pts, fc, fa, sc, sa){
+            poly3(pts.map(function(q){ return pt(q[0], q[1]); }), fc, fa, sc, sa, lw);
+          }
+          function lline(ax, ay, bx, by, c, a){
+            line3(pt(ax, ay), pt(bx, by), c, a, lw);
+          }
+          /* panel body + ruler strip */
+          lpoly(rr(x0, y0, pw, ph, 0.16), [18,28,48], 0.85 * f, BLUE, 0.85 * f);
+          var rulerH = ph * 0.13, rulerY = y0 + ph - rulerH;
+          lpoly([[x0, rulerY],[x0 + pw, rulerY],[x0 + pw, y0 + ph],[x0, y0 + ph]],
+                [34,52,92], 0.6 * f, null, 0);
+          lline(x0, rulerY, x0 + pw, rulerY, BLUE, 0.5 * f);
+          var ticks = 16;
+          for (var ti = 0; ti <= ticks; ti++){
+            var tx = x0 + pw * ti / ticks;
+            var tall = ti % 4 === 0;
+            lline(tx, rulerY, tx, rulerY + rulerH * (tall ? 0.62 : 0.34), PALE, 0.55 * f);
+            if (tall && ti < ticks){
+              var sec = p.tc + ti * 2;
+              text3(pt(tx + pw * 0.012, rulerY + rulerH * 0.52),
+                    "0:" + pad2(Math.floor(sec / 60)) + ":" + pad2(sec % 60) + ":00",
+                    ph * 0.052, PALE, 0.75 * f, "left");
+            }
+          }
+          /* layer label column */
+          var labelW = pw * 0.19, clipX = x0 + labelW, clipW = pw - labelW - pw * 0.02;
+          lline(clipX - pw * 0.012, y0 + ph * 0.03, clipX - pw * 0.012, rulerY, BLUE, 0.35 * f);
+          var rowsTop = rulerY - ph * 0.035, rowH = (rowsTop - y0 - ph * 0.03) / 4;
+          p.rows.forEach(function(row, ri){
+            var ryTop = rowsTop - ri * rowH, ryBot = ryTop - rowH * 0.8, ryMid = (ryTop + ryBot) / 2;
+            /* layer colour chip + label */
+            lpoly(rr(x0 + pw * 0.025, ryMid - rowH * 0.17, pw * 0.032, rowH * 0.34, 0.03),
+                  row.chip, 0.75 * f, null, 0);
+            text3(pt(x0 + pw * 0.072, ryMid), row.label, ph * 0.055, PALE, 0.8 * f, "left");
+            lline(x0 + pw * 0.02, ryBot - rowH * 0.1, x0 + pw * 0.98, ryBot - rowH * 0.1,
+                  [70,95,140], 0.28 * f);
+            if (row.bars){
+              /* audio waveform */
+              var bw = clipW / row.bars.length;
+              row.bars.forEach(function(bv, bi){
+                var bx = clipX + bi * bw + bw * 0.22;
+                var bh = bv * rowH * 0.36;
+                lline(bx, ryMid - bh, bx, ryMid + bh, CLIP_COLORS[2], 0.9 * f);
+              });
+            } else {
+              row.clips.forEach(function(cl){
+                var cxp = clipX + cl.x * clipW, cwp = Math.max(cl.w * clipW - 0.05, 0.12);
+                lpoly(rr(cxp, ryBot, cwp, ryTop - ryBot, 0.07),
+                      cl.c, 0.55 * f, cl.c, 1 * f);
+                lline(cxp + 0.06, ryTop - rowH * 0.09, cxp + cwp - 0.06, ryTop - rowH * 0.09,
+                      PALE, 0.35 * f);
+              });
+            }
+            /* keyframe diamonds on the layer */
+            row.keys.forEach(function(kx){
+              var kxp = clipX + kx * clipW, kr = rowH * 0.16;
+              var pulse = 0.75 + Math.sin(now * 0.0022 + kx * 9 + ri) * 0.25;
+              lpoly([[kxp, ryMid + kr],[kxp + kr, ryMid],[kxp, ryMid - kr],[kxp - kr, ryMid]],
+                    [255,214,120], 0.9 * f * pulse, null, 0);
+            });
+          });
+          /* playhead sweeping the panel */
+          var phx = clipX + ((now * 0.000028 + p.phase) % 1) * clipW;
+          lline(phx, y0 + ph * 0.02, phx, y0 + ph * 0.99, [150,200,255], 0.95 * f);
+          lpoly([[phx - pw * 0.016, y0 + ph],[phx + pw * 0.016, y0 + ph],
+                 [phx, y0 + ph - rulerH * 0.55]],
+                [150,200,255], 0.95 * f, null, 0);
+        });
+
+        /* ---- app tiles with extruded depth ---- */
+        scene.tiles.forEach(function(t){
+          var bob = Math.sin(now * 0.0005 + t.phase) * 0.3;
+          var ry = Math.sin(now * 0.0004 + t.phase) * 0.42;
+          var cos = Math.cos(ry), sin = Math.sin(ry);
+          function pt(lx, ly){ return [t.x + lx * cos, t.y + bob + ly, t.z - lx * sin]; }
+          var vc = toView(t.x, t.y + bob, t.z);
+          var d = -vc[2];
+          if (d < 1.6) return;
+          var f = fade(d) * (mobile ? 1.55 : 1.35);
+          var s = t.s, hs = s / 2, lw = Math.max(mobile ? 1.4 : 1.2, H / (mobile ? 520 : 760));
+          var face = rr(-hs, -hs, s, s, s * 0.18);
+          var back = face.map(function(q){
+            var wp = pt(q[0], q[1]); return [wp[0] - s * 0.1, wp[1] - s * 0.1, wp[2] - s * 0.34];
+          });
+          poly3(back, [8,12,26], 0.7 * f, t.app.c, 0.4 * f, lw);
+          [0, 3, 6, 9].forEach(function(ci){
+            var wp = pt(face[ci][0], face[ci][1]);
+            line3(wp, back[ci], t.app.c, 0.5 * f, lw);
+          });
+          poly3(face.map(function(q){ return pt(q[0], q[1]); }),
+                [10,16,40], 0.95 * f, t.app.c, 1 * f, lw);
+          text3(pt(0, 0), t.app.t, s * 0.44, t.app.c, 1 * f, "center");
+        });
+
+        /* ---- graph-editor easing curves ---- */
+        scene.curves.forEach(function(cv){
+          var bob = Math.sin(now * 0.00042 + cv.phase) * 0.25;
+          function pt(lx, ly){ return [cv.x + lx, cv.y + bob + ly, cv.z]; }
+          var vc = toView(cv.x, cv.y + bob, cv.z);
+          var d = -vc[2];
+          if (d < 1.6) return;
+          var f = fade(d) * (mobile ? 1.55 : 1.35);
+          var hw = cv.w/2, hh = cv.h/2;
+          var lw = Math.max(mobile ? 1.3 : 1.1, H / (mobile ? 560 : 820));
+          poly3([pt(-hw,-hh), pt(hw,-hh), pt(hw,hh), pt(-hw,hh)],
+                [12,18,32], 0.4 * f, BLUE, 0.4 * f, lw);
+          line3(pt(-hw, 0), pt(hw, 0), [70,95,140], 0.3 * f, lw);
+          /* ease curve: slow-in, fast-out handles */
+          var p0 = [-hw * 0.82, -hh * 0.72], p3 = [hw * 0.82, hh * 0.72];
+          var p1 = [hw * 0.55, -hh * 0.72], p2 = [-hw * 0.55, hh * 0.72];
+          line3(pt(p0[0], p0[1]), pt(p1[0], p1[1]), PALE, 0.45 * f, lw);
+          line3(pt(p3[0], p3[1]), pt(p2[0], p2[1]), PALE, 0.45 * f, lw);
+          var prev = null;
+          for (var k = 0; k <= 26; k++){
+            var u = k / 26, iu = 1 - u;
+            var bx = iu*iu*iu*p0[0] + 3*iu*iu*u*p1[0] + 3*iu*u*u*p2[0] + u*u*u*p3[0];
+            var by = iu*iu*iu*p0[1] + 3*iu*iu*u*p1[1] + 3*iu*u*u*p2[1] + u*u*u*p3[1];
+            var cur = pt(bx, by);
+            if (prev) line3(prev, cur, cv.c, 0.95 * f, lw * 1.25);
+            prev = cur;
+          }
+          [p0, p3].forEach(function(ep){
+            var r = cv.h * 0.09;
+            poly3([pt(ep[0], ep[1] + r), pt(ep[0] + r, ep[1]),
+                   pt(ep[0], ep[1] - r), pt(ep[0] - r, ep[1])],
+                  [255,214,120], 0.95 * f, null, 0);
+          });
+          text3(pt(-hw * 0.82, hh * 0.86), "Graph Editor", cv.h * 0.14, PALE, 0.7 * f, "left");
+        });
+
+        /* ---- playhead gate ahead of the scroll camera ---- */
+        var phZ = -6 - sp * (mobile ? 38 : 30);
+        var phA = mobile ? 0.62 : 0.5;
+        line3([-scene.halfW, scene.floorY, phZ], [scene.halfW, scene.floorY, phZ],
+              [150,200,255], phA, Math.max(1.6, H / 480));
+        line3([-scene.halfW, scene.ceilY, phZ], [scene.halfW, scene.ceilY, phZ],
+              [150,200,255], phA * 0.55, Math.max(1.2, H / 640));
+        [-scene.halfW, scene.halfW].forEach(function(ex){
+          line3([ex, scene.floorY, phZ], [ex, scene.ceilY, phZ],
+                [150,200,255], phA * 0.7, Math.max(1.2, H / 640));
+        });
+        poly3([[-0.55, scene.ceilY, phZ], [0.55, scene.ceilY, phZ], [0, scene.ceilY - 0.85, phZ]],
+              [150,200,255], phA, null, 0);
+
+        /* loose keyframe diamonds */
+        scene.diamonds.forEach(function(dm){
+          var bob = Math.sin(now * 0.0006 + dm.phase) * 0.28;
+          var vc = toView(dm.x, dm.y + bob, dm.z);
+          var d = -vc[2];
+          if (d < 1.2) return;
+          var pulse = 0.65 + Math.sin(now * 0.002 + dm.phase) * 0.35;
+          var f = fade(d) * (mobile ? 1.3 : 1) * pulse;
+          var r = dm.r;
+          poly3([[dm.x, dm.y + bob + r, dm.z], [dm.x + r, dm.y + bob, dm.z],
+                 [dm.x, dm.y + bob - r, dm.z], [dm.x - r, dm.y + bob, dm.z]],
+                dm.c, 0.6 * f, null, 0);
+        });
+
+        /* particle depth field */
+        scene.pts.forEach(function(pt2){
+          var drift = Math.sin(now * 0.00035 + pt2.y * 0.6 + pt2.z * 0.25) * 0.18;
+          var v = toView(pt2.x + drift, pt2.y, pt2.z);
+          if (-v[2] < 0.8) return;
+          var p = project(v);
+          if (p[0] < -20 || p[0] > W + 20 || p[1] < -20 || p[1] > H + 20) return;
+          var r = Math.max(mobile ? 1 : 0.7, pt2.s * focal / p[2] * (mobile ? 0.042 : 0.03));
+          ctx2d.fillStyle = pt2.pale
+            ? "rgba(225,238,255," + (pt2.a * fade(p[2])).toFixed(3) + ")"
+            : "rgba(110,165,255," + (pt2.a * fade(p[2])).toFixed(3) + ")";
+          ctx2d.beginPath(); ctx2d.arc(p[0], p[1], r, 0, Math.PI * 2); ctx2d.fill();
+        });
+      }
+
+      /* ---------- section depth planes (scroll-linked) ---------- */
+      var factors = [0, 0.85, 1.05, 1.05, 0.95, 0.95, 1.3]; /* hero handled separately */
+      var sections = [];
+      document.querySelectorAll("main > section").forEach(function(sec, i){
+        var wrap = sec.querySelector(".wrap");
+        if (wrap && factors[i]) sections.push({ wrap: wrap, factor: factors[i], top: 0, height: 0 });
+      });
+      var cachedDocH = 0;
+      function cacheSections(){
+        var y = window.scrollY;
+        sections.forEach(function(s){
+          var sr = s.wrap.parentElement.getBoundingClientRect();
+          s.top = sr.top + y; s.height = sr.height;
+          s.pad = s.wrap.offsetTop; s.wrapH = s.wrap.offsetHeight;
+        });
+        cachedDocH = document.documentElement.scrollHeight;
+      }
+      function updateSections(){
+        if (Math.abs(document.documentElement.scrollHeight - cachedDocH) > 2) cacheSections();
+        var vh = window.innerHeight;
+        var isMobile = window.innerWidth <= 680;
+        var mf = isMobile ? 1.4 : 1;
+        sections.forEach(function(s){
+          var center = s.top - window.scrollY + s.height / 2;
+          var p = clamp((center - vh / 2) / (vh * 0.92), -1, 1);
+          var ap = Math.abs(p), f = s.factor * mf;
+          /* pivot at the viewport centre so tall sections tilt in
+             place instead of swinging around their distant middle */
+          var originY = clamp(vh / 2 - (s.top + s.pad - window.scrollY), 0, s.wrapH || vh);
+          s.wrap.style.transformOrigin = "50% " + originY.toFixed(0) + "px";
+          s.wrap.style.transform =
+            "perspective(" + (isMobile ? 880 : 1250) + "px) translateY(" + (p * 16 * f).toFixed(1) + "px)" +
+            " translateZ(" + (-ap * 100 * f).toFixed(1) + "px)" +
+            " rotateX(" + (p * 3.0 * f).toFixed(2) + "deg)" +
+            " scale(" + (1 - ap * 0.03 * f).toFixed(4) + ")";
+          s.wrap.style.opacity = (1 - Math.max(0, ap - 0.72) * 0.3).toFixed(3);
+        });
+      }
+
+      /* ---------- mobile card/photo depth (scroll + gentle sway) ----------
+         Hover tilt does not exist on touch, so on phones each card and
+         photo tilts as it travels through the viewport and sways
+         slowly at rest — the depth is visible without touching it. */
+      var depthEls = [], depthDirty = true, depthApplied = false, swayAmp = 0;
+      var workGrid = document.getElementById("work-grid");
+      if (workGrid) new MutationObserver(function(){ depthDirty = true; })
+        .observe(workGrid, { childList: true });
+      function cacheDepthEls(){
+        var y = window.scrollY;
+        depthEls = [];
+        document.querySelectorAll(".card, .masonry .photo-btn").forEach(function(node, i){
+          var r = node.getBoundingClientRect();
+          depthEls.push({ node: node, top: r.top + y, height: r.height, i: i, card: node.classList.contains("card") });
+        });
+        depthDirty = false;
+      }
+      function updateDepthEls(now){
+        if (!mobile){
+          if (depthApplied){
+            depthEls.forEach(function(d){
+              d.node.classList.remove("scroll-tilt");
+              ["--rx","--ry","--px","--py","--lift"].forEach(function(v){ d.node.style.removeProperty(v); });
+            });
+            depthApplied = false;
+          }
+          return;
+        }
+        if (depthDirty) cacheDepthEls();
+        depthApplied = true;
+        /* sway only while the page is actually moving, then settle
+           dead still — tap targets must not drift under a finger */
+        swayAmp += ((Math.abs(vel) > 0.4 ? 1 : 0) - swayAmp) * 0.07;
+        if (swayAmp < 0.01) swayAmp = 0;
+        var vh = window.innerHeight, y = window.scrollY;
+        depthEls.forEach(function(d){
+          var center = d.top - y + d.height / 2;
+          if (center < -vh * 0.4 || center > vh * 1.4) return;
+          var p = clamp((center - vh / 2) / (vh * 0.82), -1, 1);
+          var sway = Math.sin(now * 0.00085 + d.i * 1.7) * swayAmp;
+          d.node.classList.add("scroll-tilt");
+          d.node.style.setProperty("--rx", (p * 8.5).toFixed(2) + "deg");
+          d.node.style.setProperty("--ry", (sway * 2.6 * (1 - Math.abs(p) * 0.45)).toFixed(2) + "deg");
+          d.node.style.setProperty("--px", (sway * 0.5).toFixed(3));
+          d.node.style.setProperty("--py", (p * 0.95).toFixed(3));
+          if (d.card) d.node.style.setProperty("--lift", (-(1 - Math.abs(p)) * 9).toFixed(1) + "px");
+        });
+      }
+
+      /* ---------- camera + render loop ---------- */
+      var sp = 0, vel = 0, lastY = window.scrollY;
+      var mx = 0, my = 0, tmx = 0, tmy = 0;
+      var heroEl = document.querySelector(".hero");
+      var lastHeroTouch = -1e9;
+      if (fine){
+        window.addEventListener("pointermove", function(e){
+          if (e.pointerType !== "mouse") return;
+          tmx = (e.clientX / window.innerWidth) * 2 - 1;
+          tmy = (e.clientY / window.innerHeight) * 2 - 1;
+        }, { passive: true });
+      } else if (heroEl){
+        /* finger drag on the hero steers its 3D planes directly */
+        heroEl.addEventListener("pointermove", function(e){
+          if (e.pointerType === "mouse") return;
+          tmx = clamp((e.clientX / window.innerWidth) * 2 - 1, -1, 1);
+          tmy = clamp((e.clientY / window.innerHeight) * 2 - 1, -1, 1);
+          lastHeroTouch = performance.now();
+        }, { passive: true });
+      }
+      function resize(){
+        var wasMobile = mobile;
+        mobile = window.innerWidth <= 680;
+        var dpr = Math.min(window.devicePixelRatio || 1, mobile ? 1.25 : 1.75);
+        canvas.width = Math.round(window.innerWidth * dpr);
+        canvas.height = Math.round(window.innerHeight * dpr);
+        if (ctx2d && wasMobile !== mobile) initScene();
+        depthDirty = true;
+        cacheSections();
+      }
+
+      function frame(now){
+        requestAnimationFrame(frame);
+        if ((dialog && dialog.open) || (lightbox && lightbox.open)) return; /* pause behind modal */
+
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        var target = max > 0 ? clamp(window.scrollY / max, 0, 1) : 0;
+        sp += (target - sp) * (mobile ? 0.09 : 0.06);     /* inertia */
+        if (Math.abs(target - sp) < 0.00005) sp = target;
+        vel += ((window.scrollY - lastY) - vel) * 0.09;   /* scroll velocity */
+        lastY = window.scrollY;
+        if (mobile && now - lastHeroTouch > 2600){
+          /* slow sway so the hero depth reads on the first screen,
+             easing to a complete stop after ~10s so buttons sit still */
+          var env = clamp(1 - Math.max(0, now - 6000) / 4000, 0, 1);
+          tmx = Math.sin(now * 0.00042) * 0.62 * env;
+          tmy = Math.cos(now * 0.00034) * 0.46 * env;
+        }
+        mx += (tmx - mx) * 0.05;
+        my += (tmy - my) * 0.05;
+        if (mobile && heroEl && window.scrollY < window.innerHeight * 1.2){
+          heroEl.style.setProperty("--mx", mx.toFixed(4));
+          heroEl.style.setProperty("--my", my.toFixed(4));
+        }
+
+        progressBar.style.transform = "scaleX(" + sp.toFixed(4) + ")";
+        updateSections();
+        updateDepthEls(now);
+
+        if (!ctx2d) return;
+        /* mobile camera: wider FOV for portrait, deeper dolly, stronger
+           bank/yaw so the flight through the tunnel is unmistakable */
+        var camX = Math.sin(sp * Math.PI * 3) * (mobile ? 2.3 : 1.7) + mx * (mobile ? 1.1 : 0.8);
+        var camY = Math.cos(sp * Math.PI * 2) * (mobile ? 1.35 : 0.95) - my * (mobile ? 0.7 : 0.5);
+        var camZ = 11 - sp * (mobile ? 38 : 30);          /* dolly through space */
+        var yaw = Math.sin(sp * Math.PI * 3) * (mobile ? 0.1 : 0.055) + mx * (mobile ? 0.09 : 0.07);
+        var pitch = Math.cos(sp * Math.PI * 2) * (mobile ? 0.045 : 0.022) - my * (mobile ? 0.06 : 0.045);
+        var bank = Math.sin(sp * Math.PI * 4) * (mobile ? 0.034 : 0.016)
+          + clamp(vel * (mobile ? 0.0009 : 0.00055), mobile ? -0.06 : -0.035, mobile ? 0.06 : 0.035);
+        var fov = ((mobile ? 69 : 57) + Math.min(mobile ? 15 : 9, Math.abs(vel) * (mobile ? 0.16 : 0.11))) * Math.PI / 180;
+        var view = mul(rotZ(bank), mul(rotX(pitch), mul(rotY(yaw), trans(-camX, -camY, -camZ))));
+        drawScene(now, view, fov, sp);
+      }
+
+      /* defer init until after first paint so content leads */
+      setTimeout(function(){
+        initScene();
+        resize();
+        window.addEventListener("resize", resize);
+        window.addEventListener("load", function(){ cacheSections(); depthDirty = true; });
+        requestAnimationFrame(frame);
+      }, 50);
+    })();
+  </script>
+</body>
+</html>
